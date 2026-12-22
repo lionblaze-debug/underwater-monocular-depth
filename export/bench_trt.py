@@ -92,13 +92,14 @@ def time_call(fn, warmup, iters):
 @torch.no_grad()
 def compare_frames(model, runner, frames, batch_size):
     """真实帧上 torch(fp32) vs TRT 的输出差与指标差。"""
+    dev = next(model.parameters()).device
     torch_rows, trt_rows = [], []
     diff = {"max_abs": 0.0, "mean_abs": 0.0, "mean_rel": 0.0, "n_px": 0}
     for start in range(0, len(frames), batch_size):
         chunk = frames[start:start + batch_size]
-        x = torch.cat([f[0] for f in chunk], dim=0).cuda()
-        gt = torch.cat([f[1] for f in chunk], dim=0).cuda()
-        valid = torch.cat([f[2] for f in chunk], dim=0).cuda()
+        x = torch.cat([f[0] for f in chunk], dim=0).to(dev)
+        gt = torch.cat([f[1] for f in chunk], dim=0).to(dev)
+        valid = torch.cat([f[2] for f in chunk], dim=0).to(dev)
         ref = model(x)
         got = runner.infer(x)
         for i, f in enumerate(chunk):

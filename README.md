@@ -4,11 +4,23 @@ FLSea 水下场景的单目**绝对深度**估计（米制）。输入左目水�
 
 仓库包含完整的训练 / 评估 / 可视化链路、GT 数据审计报告，以及把 `rock_garden1` 整场景留出的跨场景泛化实验。所有结果数字都附带口径说明和已知局限，没有测试集，因此结论只写到能被实测支持的边界。
 
+![单目水下深度估计](docs/social_preview.png)
+
 - 主模型：`resnet18`（timm）+ GroupNorm 深度头、多尺度监督、EMA/SWA、分层解冻，crop 320×640，d ∈ [0.3, 13.0] m
 - 主结果（4 场景训练，中心 320×640，`val_mode=uniform`）：AbsRel **0.0484** / RMSE **0.3226 m** / δ1 **0.9790**
 - 跨场景（`rock_garden1` 未参与训练，中值尺度对齐后）：AbsRel **0.165–0.172** / δ1 **0.756–0.773**，比训练场景差 4–5 倍
 
 > 注意：0.0484 是"同场景、同序列近邻帧 + 中心裁剪"的插值精度，不能当泛化数字引用。详见「结果」与「口径与局限」。
+
+## 效果示例
+
+预测三联图：左目 RGB → GT 深度 → 预测深度，每行一帧、每行独立色标（单位 m），灰色表示该像素没有有效 GT 标签。权重为 P10_2 EMA，输入为中心 320×640 裁剪。
+
+![canyon1 预测三联图](docs/images/pred_canyon1.png)
+
+![rock_garden2 预测三联图](docs/images/pred_rock_garden2.png)
+
+`docs/social_preview.png` 为仓库社交预览图（GitHub 仓库 Settings 中设置）。
 
 ## 仓库结构
 
@@ -30,6 +42,7 @@ FLSea 水下场景的单目**绝对深度**估计（米制）。输入左目水�
 | `gt_audit/` | **数据审计报告**：全帧统计、尺度比、SGBM/SIFT 几何核查，报告正文 `rock_garden1_gt_audit.md`，证据 JSON 与 `figs/` 插图。 |
 | `holdout_rg1/` | **留出场景实验**：结果表 `results_table.md` / `.csv`，原始评估 JSON 与作业日志。 |
 | `weights/` | 权重目录（`*.pt` 已被 `.gitignore` 排除，见「权重」）。 |
+| `docs/` | 预测三联图（`docs/images/`）与仓库社交预览图 `docs/social_preview.png`。 |
 
 ## 环境要求
 
@@ -117,6 +130,22 @@ python eval_holdout.py --ckpt /path/to/last.pt --use ema \
 python viz_depth.py --ckpt weights/ckpt_P10_2_ms_unfreeze_best.pt \
   --root /path/to/FLSea --scene rock_garden1
 ```
+
+## 预测示例
+
+下面两张图由 `weights/ckpt_P10_2_ms_unfreeze_best.pt`（`--use ema`）在 CPU 上对原始帧真实推理生成，未做修图。每行一次前向：RGB 输入 / GT 深度 / 预测深度；**每行独立色标**（标尺单位米，GT 与预测同行共用），灰色为无有效 GT 的像素；推理口径与主表一致（中心 320×640 裁剪）。
+
+canyon1（峡谷壁，中值深度 1.3–6.0 m，覆盖近景岩石 → 中景 → 远景）：
+
+![canyon1 预测对比](docs/images/pred_canyon1.png)
+
+rock_garden2（浅水珊瑚礁，中值深度 1.7–3.0 m，该场景本身没有更深内容，所以"远景"只到约 3 m）：
+
+![rock_garden2 预测对比](docs/images/pred_rock_garden2.png)
+
+- 各行帧：canyon1 为 `LFT_01_021726` / `LFT_01_015996` / `LFT_01_018366` / `LFT_01_003576`，rock_garden2 为 `LFT_16_000666` / `LFT_16_001506` / `LFT_16_000060`；行内 AbsRel 是该帧有效像素上的逐像素均值，单帧数值围绕主表 0.0484 波动（近景帧普遍更差，与「已知问题」中近处不更准一条一致）。
+- 每行色标不同是为了浅/深内容都看得清，**跨行不可比**。
+- **rock_garden1 未用于任何配图**：其 GT 标签尺度系统性偏小约 2 倍（见「留出场景验证」），做 RGB | GT | Pred 对比会让人误判误差归属。
 
 ## 结果
 

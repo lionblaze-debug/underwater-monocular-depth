@@ -192,7 +192,7 @@ python export/export_onnx.py --height 736 --width 1280   # 输出 export/onnx/de
 
 | 精度 | 构建 | 引擎大小 | TRT 内部构建耗时 | 计算层精度 |
 |---|---|---|---|---|
-| fp32 | 成功 | 58.1 MiB（60,951,900 B） | 22.4 s | 43/43 计算层 Float（融合后 94 层全 Float） |
+| fp32 | 成功 | 58.1 MiB（60,951,900 B） | 22.4 s | 52/52 计算层 Float（融合后 94 层全 Float） |
 | fp16 | 成功 | 30.7 MiB（32,227,428 B） | 40.4 s（其中 formats/tactics 选择 38.4 s） | 43/43 计算层 Half；80 层里 78 层全 Half，只有 2 个 Reformat（输入 float32→half、输出 half→float32） |
 
 「计算层精度」的来源是 verbose 构建日志的 `Engine Layer Information` 段：每行给出融合后引擎层的实际输入/输出张量类型（`Half[...]` / `Float[...]`），脚本按层名聚合后写进 `*_build.json`。TRT 10 已删掉 `ILayer.precision`，Inspector 的 JSON 也不再带精度字段，所以只认日志。**fp16 下没有任何计算层退回 fp32**——29 个 CaskConvolution、4 个 ConvTranspose、1 个 MaxPool、8 个 Myelin（GroupNorm/激活的融合体）、1 个 Resize 全是 Half，末端 `Sigmoid/Mul/Add/Exp` 也在 Half 里。

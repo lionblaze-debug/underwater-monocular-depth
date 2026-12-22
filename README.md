@@ -43,6 +43,7 @@ rock_garden2（浅水珊瑚礁，中值深度 1.7–3.0 m；该场景本身没�
 | `viz_depth.py` | 生成预测可视化图，并按 GT 深度分桶统计 AbsRel。 |
 | `finetune_tta.py` | 场景自适应微调：冻结高层，只微调解码器低层。 |
 | `stat_rgb.py` | 统计各场景 RGB 均值 / 方差，供颜色归一化使用。 |
+| `export/` | 部署链路：`export_onnx.py` 导出固定分辨率 ONNX 并校验数值等价，`build_trt.py` 构建 fp32/fp16 引擎并统计逐层精度，`bench_trt.py` 测延迟 / 显存 / 与 PyTorch 的精度差。用法与实测数字见「ONNX / TensorRT 推理」。 |
 | `eval_depth.py`、`eval_depth_quality.py` | **历史自监督分支，已不维护**：依赖 `ckpt["depth"]/ckpt["pose"]` 与 UVMulti 目录结构，与本仓库 checkpoint 不兼容，也不产出 AbsRel / RMSE / δ1–δ3。 |
 | `scripts/` | 各阶段实验的驱动脚本（`run_p*.sh` 训练、`eval_p*.sh` 评估、`summarize_*.sh` 汇总）。路径为训练机上的绝对路径，按需修改。 |
 | `logs/` | 对应实验的训练 / 评估日志，README 中的历史数字均可在其中查到。 |
@@ -138,6 +139,74 @@ python eval_holdout.py --ckpt /path/to/last.pt --use ema \
 python viz_depth.py --ckpt weights/ckpt_P10_2_ms_unfreeze_best.pt \
   --root /path/to/FLSea --scene rock_garden1
 ```
+
+## ONNX / TensorRT 推理
+
+部署侧脚本都在 `export/`：`export_onnx.py` 导出 + 数值校验，`build_trt.py` 构建引擎，`bench_trt.py` 测延迟 / 显存 / 精度，`common.py` 是共用加载逻辑。
+
+```bash
+# 1) 导出 ONNX（CPU 即可，约 3 s）
+python export/export_onnx.py --ckpt weights/ckpt_P10_2_ms_unfreeze_best.pt --use ema \
+  --height 320 --width 640 --opset 17
+# 给出 --root 时顺带在真实帧上和 PyTorch 对比：
+python export/export_onnx.py --ckpt weights/ckpt_P10_2_ms_unfreeze_best.pt \
+  --height 320 --width 640 --root /path/to/FLSea --scenes canyon1 rock_garden2 canyon2
+
+# 2) 构建 TensorRT 引擎（需可见 GPU）
+pip install --target /some/pylibs "tensorrt-cu12==10.13.3.9"
+export PYTHONPATH=/some/pylibs:$PYTHONPATH
+export LD_LIBRARY_PATH=/some/pylibs/tensorrt_libs:$LD_LIBRARY_PATH
+python export/build_trt.py --onnx export/onnx/depth_320x640.onnx \
+  --name depth_320x640 --precision fp32 fp16 --verbose --out-dir export/trt
+
+# 3) 延迟 / 显存 / 与 PyTorch 的精度差
+python export/bench_trt.py --name depth_320x640 --root /path/to/FLSea \
+  --scenes canyon1 rock_garden2 canyon2 --n-frames 24 --batches 1 4
+```
+
+产物：`export/onnx/*.onnx`（51.3 MiB）、`export/trt/*.engine`、`export/trt/logs/*`（含 TRT verbose 构建日志），都已进 `.gitignore`；目录里只留 `*.check.json` / `*_build.json` / `*_bench.json` 三份报告。
+
+**尺寸是写死的，不要靠动态 shape。** 网络要求输入边长被 32 整除（3 次下采样 + 4 次 stride-2 上采样），720×1280 直接报错；另外解码器是 GroupNorm，统计量随视野变化（320×640→448×896→704×1280 时 AbsRel 0.049→0.073→0.132）。所以导出时只把 batch 维设为动态，空间维固定；要别的分辨率就单独导一份，例如 `pad720` 口径：
+
+```bash
+python export/export_onnx.py --height 736 --width 1280   # 输出 export/onnx/depth_736x1280.onnx
+```
+
+### ONNX 数值等价（CPU，onnxruntime 1.19.2）
+
+同一批真实帧（canyon1 / rock_garden2 / canyon2 各若干帧，中心裁剪，`uniform` 抽帧），PyTorch fp32 与 ONNX Runtime 的 `d0` 输出对比：
+
+| 导出分辨率 | 校验帧数 | max \|Δ\| | 相对误差（最差 batch） | AbsRel(PyTorch) | AbsRel(ORT) |
+|---|---|---|---|---|---|
+| 320×640 | 10 | 7.34e-05 m | 6.8e-07 | 0.05362 | 0.05362 |
+| 736×1280 | 10 | 1.38e-04 m | 7.2e-06 | 0.11647 | 0.11647 |
+| 320×640（随机输入 batch=2） | — | 3.5e-06 | 2.7e-06 | — | — |
+
+- 误差量级是 float32 累加顺序差异，换算成相对误差 ≤1e-5，指标到小数点后 5 位完全一致。
+- 表里的 AbsRel 是这 10 帧的抽样值，不等于「结果」表的 0.0484（那是 1469 个 batch 的全验证集口径）。
+- 736×1280 的 AbsRel 0.116 与 README「对输入尺寸敏感」一条吻合：换分辨率必须重新评估，不能拿 320×640 的数字。
+
+### TensorRT 构建（A100-SXM4-40GB / driver 575.57.08 / TensorRT 10.13.3.9）
+
+`build_trt.py` 用显式 batch、优化 profile 1–4、workspace 4 GiB：
+
+| 精度 | 构建 | 引擎大小 | TRT 内部构建耗时 | 计算层精度 |
+|---|---|---|---|---|
+| fp32 | 成功 | 58.1 MiB（60,951,900 B） | 22.4 s | 43/43 计算层 Float（融合后 94 层全 Float） |
+| fp16 | 成功 | 30.7 MiB（32,227,428 B） | 40.4 s（其中 formats/tactics 选择 38.4 s） | 43/43 计算层 Half；80 层里 78 层全 Half，只有 2 个 Reformat（输入 float32→half、输出 half→float32） |
+
+「计算层精度」的来源是 verbose 构建日志的 `Engine Layer Information` 段：每行给出融合后引擎层的实际输入/输出张量类型（`Half[...]` / `Float[...]`），脚本按层名聚合后写进 `*_build.json`。TRT 10 已删掉 `ILayer.precision`，Inspector 的 JSON 也不再带精度字段，所以只认日志。**fp16 下没有任何计算层退回 fp32**——29 个 CaskConvolution、4 个 ConvTranspose、1 个 MaxPool、8 个 Myelin（GroupNorm/激活的融合体）、1 个 Resize 全是 Half，末端 `Sigmoid/Mul/Add/Exp` 也在 Half 里。
+
+### 延迟与显存（A100，batch=1/4，预热 10 次取 50 次中位数）
+
+| batch | PyTorch fp32 | TensorRT fp32 | 加速比 |
+|---|---|---|---|
+| 1 | 4.03 ms | 1.66 ms | 2.43× |
+| 4 | 4.64 ms | 2.64 ms | 1.76× |
+
+- 320×640 输入、不含前后处理（帧解码、H2D/D2H 拷贝都在计时之外）。batch=4 时 PyTorch 的吞吐优势变明显（每张 1.16 ms），所以加速比从 2.43× 降到 1.76×。
+- 显存：TensorRT fp32 的引擎 + 执行上下文 + 单次推理缓冲合计使 GPU 已用显存增加 **210 MiB**（`torch.cuda.mem_get_info()` 前后差值，含反序列化）；PyTorch fp32 的 `max_memory_allocated` 峰值 batch=1 为 4505 MiB、batch=4 为 4860 MiB（含 cuDNN workspace 与权重），两者口径不同，不要直接相减。
+- **fp16 的延迟 / 显存、以及 TRT 输出对 PyTorch 的 AbsRel / RMSE 尚未测到**：TensorRT fp32 的延迟与显存已按上表实测，但本次 a100x4 分区排队饱和（`squeue --start` 给出的启动时间在 6 小时后），没有拿到第二个 GPU 时间窗；`gpu` 分区是 V100（SM 70），TensorRT 10.13 直接拒绝构建——日志原文 `Error Code 9: ... Target GPU SM 70 is not supported by this TensorRT release`。补齐只需在有 A100 的节点跑一次上面的第 3 条命令，结果写进 `export/trt/depth_320x640_bench.json` 的 `tensorrt.fp16` 与 `numerics.fp32/fp16`。
 
 ## 结果
 

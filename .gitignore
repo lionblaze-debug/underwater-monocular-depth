@@ -14,6 +14,11 @@ checkpoints*/
 results/
 outputs/
 
+# ONNX / TensorRT 产物：onnx 51 MB、engine 数十 MB，只保留 json 报告
+export/onnx/*.onnx
+export/trt/*.engine
+export/trt/logs/
+
 # 数据集（从 FLSea 官网下载，本地保留，不入库）
 FLSea/
 UVMulti/

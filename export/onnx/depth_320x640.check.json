@@ -1,0 +1,94 @@
+{
+  "ckpt": "weights\\ckpt_P10_2_ms_unfreeze_best.pt",
+  "use": "ema",
+  "onnx": "export\\onnx\\depth_320x640.onnx",
+  "height": 320,
+  "width": 640,
+  "opset": 17,
+  "export_seconds": 2.75,
+  "size_mib": 51.3,
+  "ckpt_args": {
+    "backbone": "resnet18",
+    "norm": "gn",
+    "depth_min": 0.3,
+    "depth_max": 13.0
+  },
+  "random": {
+    "max_abs": 3.2782554626464844e-06,
+    "mean_abs": 1.8090232742906664e-06,
+    "mean_rel": 2.921008899647859e-06,
+    "opset": 17,
+    "size_mib": 51.3
+  },
+  "frames_check": {
+    "frames": [
+      {
+        "frame": "canyon1/LFT_01_000006",
+        "max_abs": 7.343292236328125e-05,
+        "torch_abs_rel": 0.06513773649930954,
+        "ort_abs_rel": 0.06513798981904984
+      },
+      {
+        "frame": "canyon1/LFT_01_001116",
+        "max_abs": 4.100799560546875e-05,
+        "torch_abs_rel": 0.027642013505101204,
+        "ort_abs_rel": 0.0276421457529068
+      },
+      {
+        "frame": "canyon1/LFT_01_002226",
+        "max_abs": 9.5367431640625e-06,
+        "torch_abs_rel": 0.07669515162706375,
+        "ort_abs_rel": 0.07669509947299957
+      },
+      {
+        "frame": "canyon1/LFT_01_003336",
+        "max_abs": 4.291534423828125e-05,
+        "torch_abs_rel": 0.03932192176580429,
+        "ort_abs_rel": 0.039322130382061005
+      },
+      {
+        "frame": "rock_garden2/LFT_16_000006",
+        "max_abs": 2.5272369384765625e-05,
+        "torch_abs_rel": 0.0507650189101696,
+        "ort_abs_rel": 0.050765179097652435
+      },
+      {
+        "frame": "rock_garden2/LFT_16_001116",
+        "max_abs": 7.152557373046875e-06,
+        "torch_abs_rel": 0.05020584911108017,
+        "ort_abs_rel": 0.050205860286951065
+      },
+      {
+        "frame": "canyon2/LFT_03_000006",
+        "max_abs": 3.0517578125e-05,
+        "torch_abs_rel": 0.05861391872167587,
+        "ort_abs_rel": 0.058614566922187805
+      },
+      {
+        "frame": "canyon2/LFT_03_001116",
+        "max_abs": 5.91278076171875e-05,
+        "torch_abs_rel": 0.05755550041794777,
+        "ort_abs_rel": 0.0575556717813015
+      },
+      {
+        "frame": "canyon2/LFT_03_002226",
+        "max_abs": 2.0742416381835938e-05,
+        "torch_abs_rel": 0.04606566205620766,
+        "ort_abs_rel": 0.04606572166085243
+      },
+      {
+        "frame": "canyon2/LFT_03_003336",
+        "max_abs": 2.574920654296875e-05,
+        "torch_abs_rel": 0.06423072516918182,
+        "ort_abs_rel": 0.06423072516918182
+      }
+    ],
+    "torch_abs_rel_mean": 0.05362334977835417,
+    "ort_abs_rel_mean": 0.053623509034514426,
+    "worst": {
+      "max_abs": 7.343292236328125e-05,
+      "mean_rel": 6.807878207837348e-07,
+      "tag": "canyon1/LFT_01_000006"
+    }
+  }
+}

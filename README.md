@@ -16,9 +16,17 @@ FLSea 水下场景的单目**绝对深度**估计（米制）。输入左目水�
 
 预测三联图：左目 RGB → GT 深度 → 预测深度，每行一帧、每行独立色标（单位 m），灰色表示该像素没有有效 GT 标签。权重为 P10_2 EMA，输入为中心 320×640 裁剪。
 
+canyon1（峡谷壁，中值深度 1.3–6.0 m，近景岩石 → 中景 → 远景）：
+
 ![canyon1 预测三联图](docs/images/pred_canyon1.png)
 
+rock_garden2（浅水珊瑚礁，中值深度 1.7–3.0 m；该场景本身没有更深内容，所以"远景"只到约 3 m）：
+
 ![rock_garden2 预测三联图](docs/images/pred_rock_garden2.png)
+
+- 帧号：canyon1 为 `LFT_01_021726` / `LFT_01_015996` / `LFT_01_018366` / `LFT_01_003576`，rock_garden2 为 `LFT_16_000666` / `LFT_16_001506` / `LFT_16_000060`。每行标题里的 AbsRel 是该帧有效像素上的逐像素均值，单帧会围绕主表 0.0484 波动（近景帧更差，与「结果」里"近处并不更准"的分桶统计一致）。
+- 每行色标按该帧 GT 与预测的 2–98 分位取，**行与行之间不可横向比较**，同一行内 GT 与预测共用一个色标。
+- **`rock_garden1` 未用于任何配图**：其 GT 标签尺度系统性偏小约 2 倍（见「留出场景验证」），拿它做 RGB | GT | Pred 对比会让人误判误差归属。
 
 `docs/social_preview.png` 为仓库社交预览图（GitHub 仓库 Settings 中设置）。
 
@@ -130,22 +138,6 @@ python eval_holdout.py --ckpt /path/to/last.pt --use ema \
 python viz_depth.py --ckpt weights/ckpt_P10_2_ms_unfreeze_best.pt \
   --root /path/to/FLSea --scene rock_garden1
 ```
-
-## 预测示例
-
-下面两张图由 `weights/ckpt_P10_2_ms_unfreeze_best.pt`（`--use ema`）在 CPU 上对原始帧真实推理生成，未做修图。每行一次前向：RGB 输入 / GT 深度 / 预测深度；**每行独立色标**（标尺单位米，GT 与预测同行共用），灰色为无有效 GT 的像素；推理口径与主表一致（中心 320×640 裁剪）。
-
-canyon1（峡谷壁，中值深度 1.3–6.0 m，覆盖近景岩石 → 中景 → 远景）：
-
-![canyon1 预测对比](docs/images/pred_canyon1.png)
-
-rock_garden2（浅水珊瑚礁，中值深度 1.7–3.0 m，该场景本身没有更深内容，所以"远景"只到约 3 m）：
-
-![rock_garden2 预测对比](docs/images/pred_rock_garden2.png)
-
-- 各行帧：canyon1 为 `LFT_01_021726` / `LFT_01_015996` / `LFT_01_018366` / `LFT_01_003576`，rock_garden2 为 `LFT_16_000666` / `LFT_16_001506` / `LFT_16_000060`；行内 AbsRel 是该帧有效像素上的逐像素均值，单帧数值围绕主表 0.0484 波动（近景帧普遍更差，与「已知问题」中近处不更准一条一致）。
-- 每行色标不同是为了浅/深内容都看得清，**跨行不可比**。
-- **rock_garden1 未用于任何配图**：其 GT 标签尺度系统性偏小约 2 倍（见「留出场景验证」），做 RGB | GT | Pred 对比会让人误判误差归属。
 
 ## 结果
 

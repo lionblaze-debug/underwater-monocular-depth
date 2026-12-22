@@ -1,0 +1,70 @@
+==============================================================================
+                root: /root/autodl-tmp/FLSea
+               scene: rock_garden1
+              output: /root/autodl-tmp/ckpt_P0_3_reliab
+           crop_size: [320, 640]
+          batch_size: 4
+                  lr: 0.0005
+   backbone_lr_scale: 0.1
+       warmup_epochs: 3
+           grad_clip: 1.0
+              epochs: 30
+             workers: 4
+                 amp: True
+            backbone: resnet18
+           depth_min: 0.3
+           depth_max: 9.5
+     freeze_backbone: True
+      unfreeze_after: -1
+     use_reliability: True
+        reliab_floor: 0.3
+          strong_aug: False
+              device: cuda
+==============================================================================
+[rock_garden1/train] pairs: 694 (total 867, val 173)
+  strong_aug: False, d=[0.3, 9.5]
+[rock_garden1/val] pairs: 173 (total 867, val 173)
+  strong_aug: False, d=[0.3, 9.5]
+Train batches: 173, Val batches: 44
+[ResNetDepth] loaded local weights from /root/.cache/torch/hub/checkpoints/resnet18-f37072fd.pth
+[ResNetDepth] feature channels: [64, 128, 256, 512], d=[0.3, 9.5]
+[freeze] backbone frozen
+Model params: 14.22M (trainable: 3.04M)
+
+=== Training start ===
+
+== Epoch 1/30 train=0.1611 val=0.1724 | AbsRel=0.8408 RMSE=1.0682 δ1=0.0180 δ2=0.3117 δ3=0.6804 | lr=3.33e-04 t=7s ==
+  [best] saved (AbsRel=0.8408)
+== Epoch 2/30 train=0.1338 val=0.0649 | AbsRel=0.2278 RMSE=0.3577 δ1=0.4502 δ2=0.8867 δ3=0.9976 | lr=5.00e-04 t=6s ==
+  [best] saved (AbsRel=0.2278)
+== Epoch 3/30 train=0.1272 val=0.2909 | AbsRel=1.2954 RMSE=1.7640 δ1=0.0011 δ2=0.0262 δ3=0.2414 | lr=5.00e-04 t=6s ==
+== Epoch 4/30 train=0.1187 val=0.1144 | AbsRel=0.5102 RMSE=0.7069 δ1=0.2992 δ2=0.6470 δ3=0.8617 | lr=4.98e-04 t=7s ==
+== Epoch 5/30 train=0.1055 val=0.1109 | AbsRel=0.3980 RMSE=0.6444 δ1=0.4103 δ2=0.7701 δ3=0.9230 | lr=4.93e-04 t=6s ==
+== Epoch 6/30 train=0.1102 val=0.2805 | AbsRel=1.1123 RMSE=1.7199 δ1=0.0198 δ2=0.1476 δ3=0.4921 | lr=4.85e-04 t=6s ==
+== Epoch 7/30 train=0.1057 val=0.1750 | AbsRel=0.7379 RMSE=1.1010 δ1=0.0752 δ2=0.3926 δ3=0.7748 | lr=4.73e-04 t=7s ==
+== Epoch 8/30 train=0.1047 val=0.0669 | AbsRel=0.2518 RMSE=0.3803 δ1=0.6078 δ2=0.8845 δ3=0.9744 | lr=4.59e-04 t=6s ==
+== Epoch 9/30 train=0.1003 val=0.2575 | AbsRel=0.8906 RMSE=1.5642 δ1=0.1220 δ2=0.3689 δ3=0.6671 | lr=4.42e-04 t=7s ==
+== Epoch 10/30 train=0.1023 val=0.1161 | AbsRel=0.4986 RMSE=0.7340 δ1=0.2544 δ2=0.6774 δ3=0.8903 | lr=4.22e-04 t=6s ==
+== Epoch 11/30 train=0.1000 val=0.1298 | AbsRel=0.5392 RMSE=0.7919 δ1=0.2239 δ2=0.6315 δ3=0.8680 | lr=3.99e-04 t=7s ==
+== Epoch 12/30 train=0.0975 val=0.0763 | AbsRel=0.2935 RMSE=0.4157 δ1=0.5545 δ2=0.8411 δ3=0.9648 | lr=3.75e-04 t=6s ==
+== Epoch 13/30 train=0.0955 val=0.0829 | AbsRel=0.3208 RMSE=0.4880 δ1=0.5360 δ2=0.8353 δ3=0.9494 | lr=3.49e-04 t=6s ==
+== Epoch 14/30 train=0.0975 val=0.1940 | AbsRel=0.6048 RMSE=1.0786 δ1=0.2924 δ2=0.5637 δ3=0.8044 | lr=3.22e-04 t=6s ==
+== Epoch 15/30 train=0.0914 val=0.2521 | AbsRel=0.9252 RMSE=1.5221 δ1=0.0802 δ2=0.3116 δ3=0.6357 | lr=2.93e-04 t=6s ==
+== Epoch 16/30 train=0.0925 val=0.0842 | AbsRel=0.3977 RMSE=0.5242 δ1=0.4010 δ2=0.7479 δ3=0.9295 | lr=2.65e-04 t=6s ==
+== Epoch 17/30 train=0.0924 val=0.1428 | AbsRel=0.5774 RMSE=0.8931 δ1=0.2117 δ2=0.5857 δ3=0.8488 | lr=2.35e-04 t=6s ==
+== Epoch 18/30 train=0.0853 val=0.1096 | AbsRel=0.3723 RMSE=0.5555 δ1=0.4196 δ2=0.7818 δ3=0.9338 | lr=2.07e-04 t=6s ==
+== Epoch 19/30 train=0.0829 val=0.1040 | AbsRel=0.3425 RMSE=0.5289 δ1=0.4525 δ2=0.8207 δ3=0.9472 | lr=1.78e-04 t=6s ==
+== Epoch 20/30 train=0.0780 val=0.1691 | AbsRel=0.5967 RMSE=0.9742 δ1=0.2411 δ2=0.5589 δ3=0.8268 | lr=1.51e-04 t=6s ==
+== Epoch 21/30 train=0.0822 val=0.1086 | AbsRel=0.3764 RMSE=0.5899 δ1=0.4269 δ2=0.7811 δ3=0.9321 | lr=1.25e-04 t=6s ==
+== Epoch 22/30 train=0.0790 val=0.1136 | AbsRel=0.4627 RMSE=0.7057 δ1=0.3170 δ2=0.6959 δ3=0.8982 | lr=1.01e-04 t=6s ==
+== Epoch 23/30 train=0.0763 val=0.1179 | AbsRel=0.4589 RMSE=0.7066 δ1=0.3098 δ2=0.6994 δ3=0.9096 | lr=7.84e-05 t=6s ==
+== Epoch 24/30 train=0.0738 val=0.1663 | AbsRel=0.6233 RMSE=0.9659 δ1=0.1991 δ2=0.5009 δ3=0.8228 | lr=5.85e-05 t=6s ==
+== Epoch 25/30 train=0.0719 val=0.1757 | AbsRel=0.6293 RMSE=1.0185 δ1=0.2098 δ2=0.5097 δ3=0.8155 | lr=4.11e-05 t=6s ==
+== Epoch 26/30 train=0.0732 val=0.1456 | AbsRel=0.5390 RMSE=0.8638 δ1=0.2688 δ2=0.6176 δ3=0.8613 | lr=2.66e-05 t=6s ==
+== Epoch 27/30 train=0.0734 val=0.1387 | AbsRel=0.5390 RMSE=0.8274 δ1=0.2585 δ2=0.6113 δ3=0.8664 | lr=1.51e-05 t=6s ==
+== Epoch 28/30 train=0.0704 val=0.1209 | AbsRel=0.4668 RMSE=0.7157 δ1=0.3133 δ2=0.6951 δ3=0.9019 | lr=6.74e-06 t=6s ==
+== Epoch 29/30 train=0.0699 val=0.1348 | AbsRel=0.5075 RMSE=0.8007 δ1=0.2939 δ2=0.6523 δ3=0.8785 | lr=1.69e-06 t=6s ==
+== Epoch 30/30 train=0.0693 val=0.1336 | AbsRel=0.5167 RMSE=0.8013 δ1=0.2766 δ2=0.6404 δ3=0.8783 | lr=0.00e+00 t=6s ==
+
+Best AbsRel: 0.2278
+Checkpoint: /root/autodl-tmp/ckpt_P0_3_reliab

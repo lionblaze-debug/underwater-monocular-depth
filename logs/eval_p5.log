@@ -1,0 +1,32 @@
+=== P5 三切分评估（tail / uniform / block，以 tail 为主要排序）===
+
+===== ckpt_P4_3_swa =====
+use : model, epoch=swa
+[   tail] n= 173 | AbsRel=0.0888  RMSE=0.1359  δ1=0.9443  δ2=0.9918  δ3=0.9984
+[uniform] n= 174 | AbsRel=0.0954  RMSE=0.3026  δ1=0.9280  δ2=0.9800  δ3=0.9924
+[  block] n= 150 | AbsRel=0.0763  RMSE=0.2486  δ1=0.9494  δ2=0.9898  δ3=0.9968
+
+===== ckpt_P5_1_ms_swa =====
+use : model, epoch=swa
+[   tail] n= 173 | AbsRel=0.1168  RMSE=0.1750  δ1=0.8966  δ2=0.9726  δ3=0.9937
+[uniform] n= 174 | AbsRel=0.1080  RMSE=0.3273  δ1=0.9058  δ2=0.9738  δ3=0.9906
+[  block] n= 150 | AbsRel=0.0851  RMSE=0.2677  δ1=0.9402  δ2=0.9896  δ3=0.9971
+
+===== ckpt_P5_2_dense_swa =====
+use : model, epoch=swa
+[   tail] n= 173 | AbsRel=0.1174  RMSE=0.1672  δ1=0.8974  δ2=0.9637  δ3=0.9910
+[uniform] n= 174 | AbsRel=0.1129  RMSE=0.3468  δ1=0.8906  δ2=0.9731  δ3=0.9903
+[  block] n= 150 | AbsRel=0.0980  RMSE=0.3155  δ1=0.8888  δ2=0.9851  δ3=0.9957
+
+===== ckpt_P5_3_long_swa =====
+use : model, epoch=swa
+[   tail] n= 173 | AbsRel=0.0678  RMSE=0.1085  δ1=0.9775  δ2=0.9983  δ3=1.0000
+[uniform] n= 174 | AbsRel=0.0861  RMSE=0.2753  δ1=0.9446  δ2=0.9858  δ3=0.9946
+[  block] n= 150 | AbsRel=0.0710  RMSE=0.2259  δ1=0.9590  δ2=0.9920  δ3=0.9979
+
+===== ckpt_P5_4_blocktrain_swa =====
+ckpt: /root/autodl-tmp/ckpt_P5_4_blocktrain_swa/best.pt
+use : model, epoch=swa
+[   tail] n= 173 | AbsRel=0.1018  RMSE=0.1528  δ1=0.9212  δ2=0.9842  δ3=0.9962
+[uniform] n= 174 | AbsRel=0.1041  RMSE=0.3312  δ1=0.9004  δ2=0.9775  δ3=0.9918
+[  block] n= 150 | AbsRel=0.0975  RMSE=0.3159  δ1=0.8827  δ2=0.9823  δ3=0.9957

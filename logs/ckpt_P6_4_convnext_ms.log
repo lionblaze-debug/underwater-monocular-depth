@@ -1,0 +1,281 @@
+==============================================================================
+                root: /root/autodl-tmp/FLSea
+              scenes: ['rock_garden1', 'rock_garden2']
+              output: /root/autodl-tmp/ckpt_P6_4_convnext_ms
+           crop_size: [320, 640]
+          batch_size: 4
+                  lr: 0.0003
+   backbone_lr_scale: 0.1
+       warmup_epochs: 10
+           grad_clip: 1.0
+              epochs: 120
+             workers: 4
+                 amp: True
+            backbone: convnext_tiny
+           depth_min: 0.3
+           depth_max: 9.5
+                norm: gn
+     freeze_backbone: True
+      unfreeze_after: -1
+   output_only_until: 10
+             use_ema: True
+           ema_decay: 0.9999
+             use_swa: True
+           swa_start: 50
+           swa_every: 2
+            val_mode: uniform
+          val_stride: 5
+          block_size: 30
+          block_seed: 42
+       scene_balance: True
+         near_weight: 2.0
+         near_thresh: 1.0
+              device: cuda
+==============================================================================
+[rock_garden1/train] pairs: 693 (total 867, mode=uniform)
+[rock_garden2/train] pairs: 244 (total 305, mode=uniform)
+  [balance] rock_garden1: 693 -> 693 (x1)
+  [balance] rock_garden2: 244 -> 732 (x3)
+[combined/train] total: 1425, d=[0.3,9.5], scenes=['rock_garden1', 'rock_garden2'], balance=True
+[rock_garden1/val] pairs: 174 (total 867, mode=uniform)
+[rock_garden2/val] pairs: 61 (total 305, mode=uniform)
+[combined/val] total: 235, d=[0.3,9.5], scenes=['rock_garden1', 'rock_garden2'], balance=False
+Train batches: 356, Val batches: 59
+[ConvNeXtDepth] loaded /root/.cache/torch/hub/checkpoints/convnext_tiny-983f1562.pth
+[ConvNeXtDepth] chs=[96, 192, 384, 768], d=[0.3,9.5], norm=gn
+[freeze] backbone frozen
+Params: 34.66M (trainable: 6.84M)
+
+=== Training start ===
+
+== Epoch 1/120 train=0.2993 val=0.2369 | AbsRel=0.3355 RMSE=1.1422 δ1=0.3388 δ2=0.6353 δ3=0.8335 | lr=6.00e-05 t=12s ==
+  [best] saved (AbsRel=0.3355 from ema)
+== Epoch 2/120 train=0.2997 val=0.2361 | AbsRel=0.3351 RMSE=1.1381 δ1=0.3412 δ2=0.6382 δ3=0.8358 | lr=9.00e-05 t=11s ==
+  [best] saved (AbsRel=0.3351 from ema)
+== Epoch 3/120 train=0.2969 val=0.2351 | AbsRel=0.3347 RMSE=1.1330 δ1=0.3441 δ2=0.6417 δ3=0.8386 | lr=1.20e-04 t=11s ==
+  [best] saved (AbsRel=0.3347 from ema)
+== Epoch 4/120 train=0.2894 val=0.2341 | AbsRel=0.3344 RMSE=1.1283 δ1=0.3468 δ2=0.6450 δ3=0.8411 | lr=1.50e-04 t=12s ==
+  [best] saved (AbsRel=0.3344 from ema)
+== Epoch 5/120 train=0.2926 val=0.2332 | AbsRel=0.3342 RMSE=1.1236 δ1=0.3495 δ2=0.6481 δ3=0.8435 | lr=1.80e-04 t=12s ==
+  [best] saved (AbsRel=0.3342 from ema)
+== Epoch 6/120 train=0.2920 val=0.2323 | AbsRel=0.3339 RMSE=1.1193 δ1=0.3518 δ2=0.6510 δ3=0.8456 | lr=2.10e-04 t=11s ==
+  [best] saved (AbsRel=0.3339 from ema)
+== Epoch 7/120 train=0.2932 val=0.2314 | AbsRel=0.3338 RMSE=1.1150 δ1=0.3542 δ2=0.6538 δ3=0.8477 | lr=2.40e-04 t=11s ==
+  [best] saved (AbsRel=0.3338 from ema)
+== Epoch 8/120 train=0.2933 val=0.2305 | AbsRel=0.3336 RMSE=1.1111 δ1=0.3563 δ2=0.6562 δ3=0.8496 | lr=2.70e-04 t=12s ==
+  [best] saved (AbsRel=0.3336 from ema)
+== Epoch 9/120 train=0.2898 val=0.2297 | AbsRel=0.3335 RMSE=1.1074 δ1=0.3583 δ2=0.6586 δ3=0.8513 | lr=3.00e-04 t=12s ==
+  [best] saved (AbsRel=0.3335 from ema)
+== Epoch 10/120 train=0.2917 val=0.2288 | AbsRel=0.3334 RMSE=1.1036 δ1=0.3603 δ2=0.6609 δ3=0.8530 | lr=3.00e-04 t=11s ==
+  [best] saved (AbsRel=0.3334 from ema)
+== Epoch 11/120 train=0.2483 val=0.2177 | AbsRel=0.3380 RMSE=1.0510 δ1=0.3863 δ2=0.6897 δ3=0.8687 | lr=3.00e-04 t=12s ==
+== Epoch 12/120 train=0.2256 val=0.2130 | AbsRel=0.3452 RMSE=1.0271 δ1=0.3963 δ2=0.7003 δ3=0.8711 | lr=3.00e-04 t=12s ==
+== Epoch 13/120 train=0.1947 val=0.2074 | AbsRel=0.3533 RMSE=1.0061 δ1=0.4043 δ2=0.7075 δ3=0.8720 | lr=2.99e-04 t=12s ==
+== Epoch 14/120 train=0.1696 val=0.1997 | AbsRel=0.3577 RMSE=0.9854 δ1=0.4131 δ2=0.7139 δ3=0.8747 | lr=2.99e-04 t=11s ==
+== Epoch 15/120 train=0.1670 val=0.1921 | AbsRel=0.3600 RMSE=0.9646 δ1=0.4249 δ2=0.7206 δ3=0.8788 | lr=2.98e-04 t=11s ==
+== Epoch 16/120 train=0.1476 val=0.1840 | AbsRel=0.3600 RMSE=0.9425 δ1=0.4363 δ2=0.7283 δ3=0.8847 | lr=2.98e-04 t=12s ==
+== Epoch 17/120 train=0.1447 val=0.1762 | AbsRel=0.3580 RMSE=0.9188 δ1=0.4459 δ2=0.7364 δ3=0.8924 | lr=2.97e-04 t=11s ==
+== Epoch 18/120 train=0.1365 val=0.1685 | AbsRel=0.3552 RMSE=0.8939 δ1=0.4548 δ2=0.7452 δ3=0.9008 | lr=2.96e-04 t=11s ==
+== Epoch 19/120 train=0.1333 val=0.1618 | AbsRel=0.3521 RMSE=0.8706 δ1=0.4624 δ2=0.7548 δ3=0.9083 | lr=2.95e-04 t=11s ==
+== Epoch 20/120 train=0.1252 val=0.1559 | AbsRel=0.3472 RMSE=0.8489 δ1=0.4692 δ2=0.7654 δ3=0.9147 | lr=2.94e-04 t=12s ==
+== Epoch 21/120 train=0.1184 val=0.1512 | AbsRel=0.3437 RMSE=0.8304 δ1=0.4729 δ2=0.7749 δ3=0.9198 | lr=2.93e-04 t=12s ==
+== Epoch 22/120 train=0.1137 val=0.1475 | AbsRel=0.3412 RMSE=0.8146 δ1=0.4749 δ2=0.7838 δ3=0.9243 | lr=2.91e-04 t=11s ==
+== Epoch 23/120 train=0.1155 val=0.1443 | AbsRel=0.3392 RMSE=0.8008 δ1=0.4767 δ2=0.7920 δ3=0.9288 | lr=2.90e-04 t=11s ==
+== Epoch 24/120 train=0.1050 val=0.1418 | AbsRel=0.3391 RMSE=0.7896 δ1=0.4773 δ2=0.7986 δ3=0.9319 | lr=2.88e-04 t=12s ==
+== Epoch 25/120 train=0.1105 val=0.1396 | AbsRel=0.3385 RMSE=0.7799 δ1=0.4785 δ2=0.8044 δ3=0.9339 | lr=2.86e-04 t=12s ==
+== Epoch 26/120 train=0.0982 val=0.1374 | AbsRel=0.3372 RMSE=0.7709 δ1=0.4808 δ2=0.8094 δ3=0.9357 | lr=2.85e-04 t=12s ==
+== Epoch 27/120 train=0.0978 val=0.1350 | AbsRel=0.3345 RMSE=0.7610 δ1=0.4849 δ2=0.8148 δ3=0.9377 | lr=2.83e-04 t=11s ==
+== Epoch 28/120 train=0.0972 val=0.1328 | AbsRel=0.3317 RMSE=0.7518 δ1=0.4890 δ2=0.8199 δ3=0.9396 | lr=2.81e-04 t=11s ==
+  [best] saved (AbsRel=0.3317 from ema)
+== Epoch 29/120 train=0.0935 val=0.1304 | AbsRel=0.3272 RMSE=0.7413 δ1=0.4949 δ2=0.8258 δ3=0.9420 | lr=2.78e-04 t=12s ==
+  [best] saved (AbsRel=0.3272 from ema)
+== Epoch 30/120 train=0.0898 val=0.1278 | AbsRel=0.3221 RMSE=0.7304 δ1=0.5023 δ2=0.8319 δ3=0.9445 | lr=2.76e-04 t=12s ==
+  [best] saved (AbsRel=0.3221 from ema)
+== Epoch 31/120 train=0.0830 val=0.1252 | AbsRel=0.3169 RMSE=0.7198 δ1=0.5101 δ2=0.8376 δ3=0.9470 | lr=2.74e-04 t=12s ==
+  [best] saved (AbsRel=0.3169 from ema)
+== Epoch 32/120 train=0.0872 val=0.1229 | AbsRel=0.3119 RMSE=0.7100 δ1=0.5180 δ2=0.8430 δ3=0.9493 | lr=2.71e-04 t=12s ==
+  [best] saved (AbsRel=0.3119 from ema)
+== Epoch 33/120 train=0.0865 val=0.1205 | AbsRel=0.3063 RMSE=0.6999 δ1=0.5269 δ2=0.8485 δ3=0.9517 | lr=2.69e-04 t=12s ==
+  [best] saved (AbsRel=0.3063 from ema)
+== Epoch 34/120 train=0.0826 val=0.1183 | AbsRel=0.3016 RMSE=0.6913 δ1=0.5349 δ2=0.8532 δ3=0.9538 | lr=2.66e-04 t=12s ==
+  [best] saved (AbsRel=0.3016 from ema)
+== Epoch 35/120 train=0.0829 val=0.1161 | AbsRel=0.2963 RMSE=0.6822 δ1=0.5434 δ2=0.8583 δ3=0.9561 | lr=2.63e-04 t=11s ==
+  [best] saved (AbsRel=0.2963 from ema)
+== Epoch 36/120 train=0.0782 val=0.1138 | AbsRel=0.2910 RMSE=0.6734 δ1=0.5523 δ2=0.8633 δ3=0.9584 | lr=2.61e-04 t=12s ==
+  [best] saved (AbsRel=0.2910 from ema)
+== Epoch 37/120 train=0.0758 val=0.1114 | AbsRel=0.2845 RMSE=0.6631 δ1=0.5627 δ2=0.8693 δ3=0.9609 | lr=2.58e-04 t=12s ==
+  [best] saved (AbsRel=0.2845 from ema)
+== Epoch 38/120 train=0.0782 val=0.1091 | AbsRel=0.2787 RMSE=0.6540 δ1=0.5720 δ2=0.8747 δ3=0.9632 | lr=2.55e-04 t=12s ==
+  [best] saved (AbsRel=0.2787 from ema)
+== Epoch 39/120 train=0.0734 val=0.1068 | AbsRel=0.2724 RMSE=0.6442 δ1=0.5822 δ2=0.8804 δ3=0.9656 | lr=2.51e-04 t=11s ==
+  [best] saved (AbsRel=0.2724 from ema)
+== Epoch 40/120 train=0.0745 val=0.1043 | AbsRel=0.2656 RMSE=0.6336 δ1=0.5933 δ2=0.8866 δ3=0.9681 | lr=2.48e-04 t=12s ==
+  [best] saved (AbsRel=0.2656 from ema)
+== Epoch 41/120 train=0.0734 val=0.1017 | AbsRel=0.2586 RMSE=0.6223 δ1=0.6050 δ2=0.8929 δ3=0.9704 | lr=2.45e-04 t=12s ==
+  [best] saved (AbsRel=0.2586 from ema)
+== Epoch 42/120 train=0.0715 val=0.0994 | AbsRel=0.2522 RMSE=0.6122 δ1=0.6157 δ2=0.8984 δ3=0.9724 | lr=2.42e-04 t=12s ==
+  [best] saved (AbsRel=0.2522 from ema)
+== Epoch 43/120 train=0.0712 val=0.0970 | AbsRel=0.2459 RMSE=0.6024 δ1=0.6261 δ2=0.9039 δ3=0.9743 | lr=2.38e-04 t=12s ==
+  [best] saved (AbsRel=0.2459 from ema)
+== Epoch 44/120 train=0.0680 val=0.0947 | AbsRel=0.2392 RMSE=0.5920 δ1=0.6373 δ2=0.9096 δ3=0.9761 | lr=2.35e-04 t=12s ==
+  [best] saved (AbsRel=0.2392 from ema)
+== Epoch 45/120 train=0.0689 val=0.0924 | AbsRel=0.2329 RMSE=0.5822 δ1=0.6484 δ2=0.9150 δ3=0.9777 | lr=2.31e-04 t=12s ==
+  [best] saved (AbsRel=0.2329 from ema)
+== Epoch 46/120 train=0.0647 val=0.0902 | AbsRel=0.2263 RMSE=0.5724 δ1=0.6602 δ2=0.9202 δ3=0.9792 | lr=2.27e-04 t=12s ==
+  [best] saved (AbsRel=0.2263 from ema)
+== Epoch 47/120 train=0.0647 val=0.0882 | AbsRel=0.2201 RMSE=0.5632 δ1=0.6715 δ2=0.9252 δ3=0.9804 | lr=2.24e-04 t=12s ==
+  [best] saved (AbsRel=0.2201 from ema)
+== Epoch 48/120 train=0.0639 val=0.0862 | AbsRel=0.2141 RMSE=0.5544 δ1=0.6828 δ2=0.9296 δ3=0.9815 | lr=2.20e-04 t=11s ==
+  [best] saved (AbsRel=0.2141 from ema)
+== Epoch 49/120 train=0.0643 val=0.0842 | AbsRel=0.2081 RMSE=0.5453 δ1=0.6948 δ2=0.9340 δ3=0.9826 | lr=2.16e-04 t=12s ==
+  [best] saved (AbsRel=0.2081 from ema)
+== Epoch 50/120 train=0.0639 val=0.0821 | AbsRel=0.2021 RMSE=0.5360 δ1=0.7072 δ2=0.9382 δ3=0.9837 | lr=2.12e-04 t=12s ==
+  [best] saved (AbsRel=0.2021 from ema)
+== Epoch 51/120 train=0.0624 val=0.0803 | AbsRel=0.1970 RMSE=0.5281 δ1=0.7184 δ2=0.9416 δ3=0.9846 | lr=2.08e-04 t=11s ==
+  [best] saved (AbsRel=0.1970 from ema)
+== Epoch 52/120 train=0.0612 val=0.0785 | AbsRel=0.1921 RMSE=0.5202 δ1=0.7293 δ2=0.9447 δ3=0.9854 | lr=2.04e-04 t=12s ==
+  [best] saved (AbsRel=0.1921 from ema)
+== Epoch 53/120 train=0.0604 val=0.0768 | AbsRel=0.1871 RMSE=0.5124 δ1=0.7405 δ2=0.9477 δ3=0.9861 | lr=2.00e-04 t=12s ==
+  [best] saved (AbsRel=0.1871 from ema)
+== Epoch 54/120 train=0.0602 val=0.0752 | AbsRel=0.1822 RMSE=0.5050 δ1=0.7515 δ2=0.9505 δ3=0.9868 | lr=1.96e-04 t=12s ==
+  [best] saved (AbsRel=0.1822 from ema)
+== Epoch 55/120 train=0.0608 val=0.0736 | AbsRel=0.1775 RMSE=0.4980 δ1=0.7620 δ2=0.9529 δ3=0.9874 | lr=1.92e-04 t=12s ==
+  [best] saved (AbsRel=0.1775 from ema)
+== Epoch 56/120 train=0.0603 val=0.0722 | AbsRel=0.1732 RMSE=0.4913 δ1=0.7718 δ2=0.9551 δ3=0.9880 | lr=1.88e-04 t=12s ==
+  [best] saved (AbsRel=0.1732 from ema)
+== Epoch 57/120 train=0.0609 val=0.0708 | AbsRel=0.1690 RMSE=0.4851 δ1=0.7808 δ2=0.9572 δ3=0.9886 | lr=1.84e-04 t=12s ==
+  [best] saved (AbsRel=0.1690 from ema)
+== Epoch 58/120 train=0.0576 val=0.0694 | AbsRel=0.1649 RMSE=0.4787 δ1=0.7898 δ2=0.9592 δ3=0.9891 | lr=1.80e-04 t=12s ==
+  [best] saved (AbsRel=0.1649 from ema)
+== Epoch 59/120 train=0.0555 val=0.0682 | AbsRel=0.1614 RMSE=0.4730 δ1=0.7973 δ2=0.9610 δ3=0.9896 | lr=1.76e-04 t=12s ==
+  [best] saved (AbsRel=0.1614 from ema)
+== Epoch 60/120 train=0.0562 val=0.0670 | AbsRel=0.1578 RMSE=0.4672 δ1=0.8047 δ2=0.9629 δ3=0.9900 | lr=1.71e-04 t=12s ==
+  [best] saved (AbsRel=0.1578 from ema)
+== Epoch 61/120 train=0.0535 val=0.0658 | AbsRel=0.1544 RMSE=0.4616 δ1=0.8117 δ2=0.9645 δ3=0.9904 | lr=1.67e-04 t=12s ==
+  [best] saved (AbsRel=0.1544 from ema)
+== Epoch 62/120 train=0.0540 val=0.0648 | AbsRel=0.1514 RMSE=0.4569 δ1=0.8177 δ2=0.9658 δ3=0.9907 | lr=1.63e-04 t=12s ==
+  [best] saved (AbsRel=0.1514 from ema)
+== Epoch 63/120 train=0.0560 val=0.0638 | AbsRel=0.1486 RMSE=0.4522 δ1=0.8235 δ2=0.9670 δ3=0.9909 | lr=1.59e-04 t=12s ==
+  [best] saved (AbsRel=0.1486 from ema)
+== Epoch 64/120 train=0.0563 val=0.0628 | AbsRel=0.1459 RMSE=0.4475 δ1=0.8291 δ2=0.9682 δ3=0.9911 | lr=1.54e-04 t=12s ==
+  [best] saved (AbsRel=0.1459 from ema)
+== Epoch 65/120 train=0.0529 val=0.0618 | AbsRel=0.1433 RMSE=0.4428 δ1=0.8345 δ2=0.9693 δ3=0.9913 | lr=1.50e-04 t=12s ==
+  [best] saved (AbsRel=0.1433 from ema)
+== Epoch 66/120 train=0.0519 val=0.0609 | AbsRel=0.1409 RMSE=0.4386 δ1=0.8394 δ2=0.9702 δ3=0.9915 | lr=1.46e-04 t=12s ==
+  [best] saved (AbsRel=0.1409 from ema)
+== Epoch 67/120 train=0.0520 val=0.0601 | AbsRel=0.1386 RMSE=0.4346 δ1=0.8439 δ2=0.9711 δ3=0.9917 | lr=1.41e-04 t=12s ==
+  [best] saved (AbsRel=0.1386 from ema)
+== Epoch 68/120 train=0.0514 val=0.0593 | AbsRel=0.1363 RMSE=0.4304 δ1=0.8484 δ2=0.9720 δ3=0.9918 | lr=1.37e-04 t=12s ==
+  [best] saved (AbsRel=0.1363 from ema)
+== Epoch 69/120 train=0.0505 val=0.0584 | AbsRel=0.1342 RMSE=0.4262 δ1=0.8526 δ2=0.9728 δ3=0.9920 | lr=1.33e-04 t=12s ==
+  [best] saved (AbsRel=0.1342 from ema)
+== Epoch 70/120 train=0.0514 val=0.0576 | AbsRel=0.1322 RMSE=0.4222 δ1=0.8565 δ2=0.9735 δ3=0.9921 | lr=1.29e-04 t=12s ==
+  [best] saved (AbsRel=0.1322 from ema)
+== Epoch 71/120 train=0.0513 val=0.0569 | AbsRel=0.1303 RMSE=0.4187 δ1=0.8600 δ2=0.9741 δ3=0.9923 | lr=1.24e-04 t=11s ==
+  [best] saved (AbsRel=0.1303 from ema)
+== Epoch 72/120 train=0.0514 val=0.0561 | AbsRel=0.1284 RMSE=0.4151 δ1=0.8636 δ2=0.9747 δ3=0.9924 | lr=1.20e-04 t=12s ==
+  [best] saved (AbsRel=0.1284 from ema)
+== Epoch 73/120 train=0.0485 val=0.0555 | AbsRel=0.1267 RMSE=0.4118 δ1=0.8668 δ2=0.9753 δ3=0.9925 | lr=1.16e-04 t=12s ==
+  [best] saved (AbsRel=0.1267 from ema)
+== Epoch 74/120 train=0.0484 val=0.0548 | AbsRel=0.1250 RMSE=0.4088 δ1=0.8698 δ2=0.9757 δ3=0.9926 | lr=1.12e-04 t=12s ==
+  [best] saved (AbsRel=0.1250 from ema)
+== Epoch 75/120 train=0.0496 val=0.0542 | AbsRel=0.1235 RMSE=0.4057 δ1=0.8727 δ2=0.9761 δ3=0.9927 | lr=1.08e-04 t=11s ==
+  [best] saved (AbsRel=0.1235 from ema)
+== Epoch 76/120 train=0.0489 val=0.0536 | AbsRel=0.1220 RMSE=0.4027 δ1=0.8754 δ2=0.9765 δ3=0.9928 | lr=1.04e-04 t=11s ==
+  [best] saved (AbsRel=0.1220 from ema)
+== Epoch 77/120 train=0.0467 val=0.0530 | AbsRel=0.1206 RMSE=0.3998 δ1=0.8781 δ2=0.9769 δ3=0.9929 | lr=9.96e-05 t=12s ==
+  [best] saved (AbsRel=0.1206 from ema)
+== Epoch 78/120 train=0.0469 val=0.0524 | AbsRel=0.1192 RMSE=0.3968 δ1=0.8807 δ2=0.9773 δ3=0.9930 | lr=9.56e-05 t=12s ==
+  [best] saved (AbsRel=0.1192 from ema)
+== Epoch 79/120 train=0.0471 val=0.0518 | AbsRel=0.1179 RMSE=0.3940 δ1=0.8832 δ2=0.9776 δ3=0.9931 | lr=9.16e-05 t=12s ==
+  [best] saved (AbsRel=0.1179 from ema)
+== Epoch 80/120 train=0.0458 val=0.0513 | AbsRel=0.1167 RMSE=0.3915 δ1=0.8853 δ2=0.9780 δ3=0.9932 | lr=8.77e-05 t=11s ==
+  [best] saved (AbsRel=0.1167 from ema)
+== Epoch 81/120 train=0.0455 val=0.0508 | AbsRel=0.1155 RMSE=0.3889 δ1=0.8875 δ2=0.9783 δ3=0.9933 | lr=8.38e-05 t=12s ==
+  [best] saved (AbsRel=0.1155 from ema)
+== Epoch 82/120 train=0.0454 val=0.0503 | AbsRel=0.1143 RMSE=0.3863 δ1=0.8896 δ2=0.9787 δ3=0.9933 | lr=8.00e-05 t=12s ==
+  [best] saved (AbsRel=0.1143 from ema)
+== Epoch 83/120 train=0.0450 val=0.0498 | AbsRel=0.1131 RMSE=0.3836 δ1=0.8918 δ2=0.9790 δ3=0.9934 | lr=7.62e-05 t=11s ==
+  [best] saved (AbsRel=0.1131 from ema)
+== Epoch 84/120 train=0.0443 val=0.0492 | AbsRel=0.1119 RMSE=0.3809 δ1=0.8939 δ2=0.9793 δ3=0.9935 | lr=7.25e-05 t=11s ==
+  [best] saved (AbsRel=0.1119 from ema)
+== Epoch 85/120 train=0.0460 val=0.0487 | AbsRel=0.1108 RMSE=0.3783 δ1=0.8959 δ2=0.9797 δ3=0.9936 | lr=6.89e-05 t=12s ==
+  [best] saved (AbsRel=0.1108 from ema)
+== Epoch 86/120 train=0.0448 val=0.0483 | AbsRel=0.1097 RMSE=0.3757 δ1=0.8978 δ2=0.9800 δ3=0.9937 | lr=6.53e-05 t=12s ==
+  [best] saved (AbsRel=0.1097 from ema)
+== Epoch 87/120 train=0.0445 val=0.0478 | AbsRel=0.1088 RMSE=0.3732 δ1=0.8996 δ2=0.9802 δ3=0.9938 | lr=6.18e-05 t=12s ==
+  [best] saved (AbsRel=0.1088 from ema)
+== Epoch 88/120 train=0.0435 val=0.0474 | AbsRel=0.1078 RMSE=0.3708 δ1=0.9013 δ2=0.9805 δ3=0.9938 | lr=5.84e-05 t=12s ==
+  [best] saved (AbsRel=0.1078 from ema)
+== Epoch 89/120 train=0.0438 val=0.0469 | AbsRel=0.1068 RMSE=0.3683 δ1=0.9030 δ2=0.9807 δ3=0.9939 | lr=5.50e-05 t=12s ==
+  [best] saved (AbsRel=0.1068 from ema)
+== Epoch 90/120 train=0.0436 val=0.0465 | AbsRel=0.1059 RMSE=0.3659 δ1=0.9047 δ2=0.9810 δ3=0.9940 | lr=5.18e-05 t=12s ==
+  [best] saved (AbsRel=0.1059 from ema)
+== Epoch 91/120 train=0.0417 val=0.0460 | AbsRel=0.1050 RMSE=0.3637 δ1=0.9062 δ2=0.9813 δ3=0.9941 | lr=4.86e-05 t=11s ==
+  [best] saved (AbsRel=0.1050 from ema)
+== Epoch 92/120 train=0.0431 val=0.0456 | AbsRel=0.1042 RMSE=0.3614 δ1=0.9077 δ2=0.9815 δ3=0.9941 | lr=4.55e-05 t=11s ==
+  [best] saved (AbsRel=0.1042 from ema)
+== Epoch 93/120 train=0.0418 val=0.0452 | AbsRel=0.1034 RMSE=0.3592 δ1=0.9092 δ2=0.9817 δ3=0.9942 | lr=4.24e-05 t=12s ==
+  [best] saved (AbsRel=0.1034 from ema)
+== Epoch 94/120 train=0.0422 val=0.0448 | AbsRel=0.1026 RMSE=0.3570 δ1=0.9106 δ2=0.9820 δ3=0.9942 | lr=3.95e-05 t=12s ==
+  [best] saved (AbsRel=0.1026 from ema)
+== Epoch 95/120 train=0.0408 val=0.0445 | AbsRel=0.1019 RMSE=0.3550 δ1=0.9119 δ2=0.9822 δ3=0.9943 | lr=3.66e-05 t=12s ==
+  [best] saved (AbsRel=0.1019 from ema)
+== Epoch 96/120 train=0.0420 val=0.0442 | AbsRel=0.1012 RMSE=0.3532 δ1=0.9131 δ2=0.9824 δ3=0.9944 | lr=3.39e-05 t=12s ==
+  [best] saved (AbsRel=0.1012 from ema)
+== Epoch 97/120 train=0.0414 val=0.0438 | AbsRel=0.1006 RMSE=0.3514 δ1=0.9141 δ2=0.9826 δ3=0.9944 | lr=3.12e-05 t=12s ==
+  [best] saved (AbsRel=0.1006 from ema)
+== Epoch 98/120 train=0.0409 val=0.0436 | AbsRel=0.1000 RMSE=0.3498 δ1=0.9151 δ2=0.9827 δ3=0.9945 | lr=2.86e-05 t=12s ==
+  [best] saved (AbsRel=0.1000 from ema)
+== Epoch 99/120 train=0.0412 val=0.0433 | AbsRel=0.0994 RMSE=0.3482 δ1=0.9161 δ2=0.9829 δ3=0.9945 | lr=2.62e-05 t=11s ==
+  [best] saved (AbsRel=0.0994 from ema)
+== Epoch 100/120 train=0.0410 val=0.0430 | AbsRel=0.0989 RMSE=0.3466 δ1=0.9170 δ2=0.9831 δ3=0.9946 | lr=2.38e-05 t=12s ==
+  [best] saved (AbsRel=0.0989 from ema)
+== Epoch 101/120 train=0.0409 val=0.0427 | AbsRel=0.0983 RMSE=0.3450 δ1=0.9179 δ2=0.9833 δ3=0.9946 | lr=2.15e-05 t=12s ==
+  [best] saved (AbsRel=0.0983 from ema)
+== Epoch 102/120 train=0.0395 val=0.0424 | AbsRel=0.0978 RMSE=0.3435 δ1=0.9187 δ2=0.9834 δ3=0.9947 | lr=1.94e-05 t=12s ==
+  [best] saved (AbsRel=0.0978 from ema)
+== Epoch 103/120 train=0.0395 val=0.0421 | AbsRel=0.0973 RMSE=0.3420 δ1=0.9196 δ2=0.9836 δ3=0.9947 | lr=1.73e-05 t=12s ==
+  [best] saved (AbsRel=0.0973 from ema)
+== Epoch 104/120 train=0.0409 val=0.0419 | AbsRel=0.0968 RMSE=0.3406 δ1=0.9203 δ2=0.9838 δ3=0.9948 | lr=1.54e-05 t=12s ==
+  [best] saved (AbsRel=0.0968 from ema)
+== Epoch 105/120 train=0.0412 val=0.0416 | AbsRel=0.0963 RMSE=0.3392 δ1=0.9211 δ2=0.9839 δ3=0.9948 | lr=1.36e-05 t=12s ==
+  [best] saved (AbsRel=0.0963 from ema)
+== Epoch 106/120 train=0.0404 val=0.0414 | AbsRel=0.0959 RMSE=0.3380 δ1=0.9217 δ2=0.9840 δ3=0.9949 | lr=1.18e-05 t=12s ==
+  [best] saved (AbsRel=0.0959 from ema)
+== Epoch 107/120 train=0.0402 val=0.0412 | AbsRel=0.0955 RMSE=0.3368 δ1=0.9224 δ2=0.9842 δ3=0.9949 | lr=1.02e-05 t=11s ==
+  [best] saved (AbsRel=0.0955 from ema)
+== Epoch 108/120 train=0.0394 val=0.0410 | AbsRel=0.0951 RMSE=0.3357 δ1=0.9230 δ2=0.9843 δ3=0.9950 | lr=8.72e-06 t=11s ==
+  [best] saved (AbsRel=0.0951 from ema)
+== Epoch 109/120 train=0.0393 val=0.0408 | AbsRel=0.0947 RMSE=0.3345 δ1=0.9236 δ2=0.9844 δ3=0.9950 | lr=7.34e-06 t=12s ==
+  [best] saved (AbsRel=0.0947 from ema)
+== Epoch 110/120 train=0.0396 val=0.0406 | AbsRel=0.0944 RMSE=0.3335 δ1=0.9242 δ2=0.9845 δ3=0.9950 | lr=6.08e-06 t=12s ==
+  [best] saved (AbsRel=0.0944 from ema)
+== Epoch 111/120 train=0.0392 val=0.0404 | AbsRel=0.0940 RMSE=0.3324 δ1=0.9248 δ2=0.9847 δ3=0.9951 | lr=4.93e-06 t=11s ==
+  [best] saved (AbsRel=0.0940 from ema)
+== Epoch 112/120 train=0.0393 val=0.0402 | AbsRel=0.0937 RMSE=0.3314 δ1=0.9254 δ2=0.9848 δ3=0.9951 | lr=3.90e-06 t=11s ==
+  [best] saved (AbsRel=0.0937 from ema)
+== Epoch 113/120 train=0.0398 val=0.0400 | AbsRel=0.0933 RMSE=0.3304 δ1=0.9259 δ2=0.9849 δ3=0.9952 | lr=2.99e-06 t=12s ==
+  [best] saved (AbsRel=0.0933 from ema)
+== Epoch 114/120 train=0.0391 val=0.0399 | AbsRel=0.0930 RMSE=0.3295 δ1=0.9264 δ2=0.9850 δ3=0.9952 | lr=2.20e-06 t=12s ==
+  [best] saved (AbsRel=0.0930 from ema)
+== Epoch 115/120 train=0.0396 val=0.0397 | AbsRel=0.0927 RMSE=0.3285 δ1=0.9269 δ2=0.9851 δ3=0.9952 | lr=1.53e-06 t=11s ==
+  [best] saved (AbsRel=0.0927 from ema)
+== Epoch 116/120 train=0.0390 val=0.0396 | AbsRel=0.0924 RMSE=0.3277 δ1=0.9273 δ2=0.9852 δ3=0.9952 | lr=9.78e-07 t=12s ==
+  [best] saved (AbsRel=0.0924 from ema)
+== Epoch 117/120 train=0.0389 val=0.0394 | AbsRel=0.0922 RMSE=0.3268 δ1=0.9278 δ2=0.9853 δ3=0.9953 | lr=5.50e-07 t=12s ==
+  [best] saved (AbsRel=0.0922 from ema)
+== Epoch 118/120 train=0.0398 val=0.0393 | AbsRel=0.0919 RMSE=0.3261 δ1=0.9282 δ2=0.9854 δ3=0.9953 | lr=2.45e-07 t=12s ==
+  [best] saved (AbsRel=0.0919 from ema)
+== Epoch 119/120 train=0.0388 val=0.0392 | AbsRel=0.0917 RMSE=0.3253 δ1=0.9286 δ2=0.9855 δ3=0.9953 | lr=6.12e-08 t=11s ==
+  [best] saved (AbsRel=0.0917 from ema)
+== Epoch 120/120 train=0.0388 val=0.0390 | AbsRel=0.0914 RMSE=0.3246 δ1=0.9289 δ2=0.9855 δ3=0.9953 | lr=0.00e+00 t=12s ==
+  [best] saved (AbsRel=0.0914 from ema)
+
+=== SWA eval ===
+[ConvNeXtDepth] timm default
+[ConvNeXtDepth] chs=[96, 192, 384, 768], d=[0.3,9.5], norm=gn
+SWA: AbsRel=0.0994  δ1=0.9148  δ2=0.9833
+
+Best AbsRel: 0.0914 (from ema)
+Checkpoint: /root/autodl-tmp/ckpt_P6_4_convnext_ms

@@ -1,0 +1,74 @@
+==============================================================================
+                root: /root/autodl-tmp/FLSea
+              scenes: ['rock_garden1', 'rock_garden2', 'canyon1', 'canyon2']
+              output: /root/autodl-tmp/ckpt_P8_2_4scene_balance
+           crop_size: [320, 640]
+          batch_size: 4
+                  lr: 0.0003
+   backbone_lr_scale: 0.1
+       warmup_epochs: 10
+           grad_clip: 1.0
+              epochs: 150
+             workers: 4
+                 amp: True
+            backbone: resnet18
+           depth_min: 0.3
+           depth_max: 13.0
+                norm: gn
+     freeze_backbone: True
+      unfreeze_after: -1
+   output_only_until: 10
+             use_ema: True
+           ema_decay: 0.9999
+             use_swa: True
+           swa_start: 75
+           swa_every: 2
+            val_mode: uniform
+          val_stride: 5
+          block_size: 30
+          block_seed: 42
+       scene_balance: True
+          color_norm: False
+   color_norm_target: rock_garden1
+         near_weight: 2.0
+         near_thresh: 1.0
+              device: cuda
+==============================================================================
+[rock_garden1/train] pairs: 693 (total 867, mode=uniform)
+[rock_garden2/train] pairs: 244 (total 305, mode=uniform)
+[canyon1/train] pairs: 3041 (total 3802, mode=uniform)
+[canyon2/train] pairs: 1889 (total 2362, mode=uniform)
+  [balance] rock_garden1: 693 -> 2772
+  [balance] rock_garden2: 244 -> 2928
+  [balance] canyon1: 3041 -> 3041
+  [balance] canyon2: 1889 -> 3778
+[combined/train] total: 12519, d=[0.3,13.0], scenes=['rock_garden1', 'rock_garden2', 'canyon1', 'canyon2'], balance=True, color_norm=False
+[rock_garden1/val] pairs: 174 (total 867, mode=uniform)
+[rock_garden2/val] pairs: 61 (total 305, mode=uniform)
+[canyon1/val] pairs: 761 (total 3802, mode=uniform)
+[canyon2/val] pairs: 473 (total 2362, mode=uniform)
+[combined/val] total: 1469, d=[0.3,13.0], scenes=['rock_garden1', 'rock_garden2', 'canyon1', 'canyon2'], balance=False, color_norm=False
+Train batches: 3129, Val batches: 368
+[ResNetDepth] loaded /root/.cache/torch/hub/checkpoints/resnet18-f37072fd.pth
+[ResNetDepth] chs=[64, 128, 256, 512], d=[0.3,13.0], norm=gn
+[freeze] backbone frozen
+Params: 14.22M (trainable: 3.04M)
+
+=== Training start ===
+
+== Epoch 1/150 train=0.4707 val=0.4561 | AbsRel=0.4579 RMSE=2.5673 δ1=0.2324 δ2=0.4470 δ3=0.6250 | lr=6.00e-05 t=93s ==
+  [best] saved (AbsRel=0.4579 from ema)
+== Epoch 2/150 train=0.4519 val=0.4421 | AbsRel=0.4532 RMSE=2.5385 δ1=0.2375 δ2=0.4570 δ3=0.6366 | lr=9.00e-05 t=92s ==
+  [best] saved (AbsRel=0.4532 from ema)
+== Epoch 3/150 train=0.4444 val=0.4283 | AbsRel=0.4482 RMSE=2.5115 δ1=0.2419 δ2=0.4665 δ3=0.6471 | lr=1.20e-04 t=91s ==
+  [best] saved (AbsRel=0.4482 from ema)
+== Epoch 4/150 train=0.4407 val=0.4182 | AbsRel=0.4445 RMSE=2.4907 δ1=0.2451 δ2=0.4738 δ3=0.6549 | lr=1.50e-04 t=92s ==
+  [best] saved (AbsRel=0.4445 from ema)
+== Epoch 5/150 train=0.4404 val=0.4115 | AbsRel=0.4421 RMSE=2.4761 δ1=0.2472 δ2=0.4789 δ3=0.6602 | lr=1.80e-04 t=91s ==
+  [best] saved (AbsRel=0.4421 from ema)
+== Epoch 6/150 train=0.4404 val=0.4072 | AbsRel=0.4407 RMSE=2.4652 δ1=0.2488 δ2=0.4824 δ3=0.6640 | lr=2.10e-04 t=91s ==
+  [best] saved (AbsRel=0.4407 from ema)
+== Epoch 7/150 train=0.4383 val=0.4044 | AbsRel=0.4400 RMSE=2.4569 δ1=0.2501 δ2=0.4849 δ3=0.6669 | lr=2.40e-04 t=91s ==
+  [best] saved (AbsRel=0.4400 from ema)
+== Epoch 8/150 train=0.4348 val=0.4029 | AbsRel=0.4395 RMSE=2.4526 δ1=0.2507 δ2=0.4861 δ3=0.6683 | lr=2.70e-04 t=92s ==
+  [best] saved (AbsRel=0.4395 from ema)

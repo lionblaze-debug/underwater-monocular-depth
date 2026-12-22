@@ -1,0 +1,20 @@
+[ResNetDepth] timm default
+[ResNetDepth] chs=[64, 128, 256, 512], d=[0.3,9.5], norm=gn
+ckpt: /root/autodl-tmp/ckpt_P7_1_ms_colornorm/best.pt  use=swa  epoch=150
+color_norm=True, target=rock_garden1
+
+[rock_garden1/val] pairs: 174 (total 867, mode=uniform)
+[color_norm] rock_garden1: mean=[0.0973225086927414, 0.38819968700408936, 0.3995576500892639], std=[0.11443930864334106, 0.17325980961322784, 0.17973926663398743]
+[color_norm] target=rock_garden1 生效
+[combined/val] total: 174, d=[0.3,9.5], scenes=['rock_garden1'], balance=False, color_norm=True
+[rock_garden1] n= 174 | AbsRel=0.0561 RMSE=0.2030 δ1=0.9697 δ2=0.9910 δ3=0.9970
+[rock_garden2/val] pairs: 61 (total 305, mode=uniform)
+[color_norm] rock_garden2: mean=[0.3563794791698456, 0.6853262186050415, 0.6487178206443787], std=[0.1622506082057953, 0.18245311081409454, 0.17822086811065674]
+[color_norm] rock_garden1: mean=[0.0973225086927414, 0.38819968700408936, 0.3995576500892639], std=[0.11443930864334106, 0.17325980961322784, 0.17973926663398743]
+[color_norm] target=rock_garden1 生效
+[combined/val] total: 61, d=[0.3,9.5], scenes=['rock_garden2'], balance=False, color_norm=True
+[rock_garden2] n=  61 | AbsRel=0.0603 RMSE=0.2364 δ1=0.9756 δ2=0.9982 δ3=0.9999
+
+=== 汇总 ===
+          rock_garden1: AbsRel=0.0561  δ1=0.9697
+          rock_garden2: AbsRel=0.0603  δ1=0.9756

@@ -1,0 +1,24 @@
+[ResNetDepth] timm default
+[ResNetDepth] chs=[64, 128, 256, 512], d=[0.3,13.0], norm=gn
+ckpt: /root/autodl-tmp/ckpt_P10_2_ms_unfreeze/best.pt
+use : swa, scene=canyon1, d=[0.3,13.0], norm=gn
+color_norm=False, val_mode=uniform
+[canyon1/val] pairs: 761 (total 3802, mode=uniform)
+[combined/val] total: 761, d=[0.3,13.0], scenes=['canyon1'], balance=False, color_norm=False
+saved /root/autodl-tmp/viz_P10_2_canyon1/00_LFT_01_000006.png
+saved /root/autodl-tmp/viz_P10_2_canyon1/01_LFT_01_000036.png
+saved /root/autodl-tmp/viz_P10_2_canyon1/02_LFT_01_000066.png
+
+=== 按 GT 深度分桶的 AbsRel (canyon1) ===
+  [0.5, 1.0) m : AbsRel=0.0816  pixels=290434
+  [1.0, 1.5) m : AbsRel=0.0855  pixels=5075502
+  [1.5, 2.0) m : AbsRel=0.0607  pixels=10964645
+  [2.0, 3.0) m : AbsRel=0.0502  pixels=26578022
+  [3.0, 4.0) m : AbsRel=0.0394  pixels=25517330
+  [4.0, 5.0) m : AbsRel=0.0390  pixels=18224720
+  [5.0, 6.0) m : AbsRel=0.0388  pixels=12989534
+  [6.0, 8.0) m : AbsRel=0.0407  pixels=13606426
+  [8.0, 10.0) m : AbsRel=0.0465  pixels=6369343
+  [10.0, 12.0) m : AbsRel=0.0473  pixels=3323054
+  [12.0, 13.0) m : AbsRel=0.0502  pixels=1433514
+  weighted AbsRel = 0.0463 (total pixels=124372524)

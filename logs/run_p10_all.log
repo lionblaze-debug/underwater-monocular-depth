@@ -1,0 +1,15 @@
+nohup: ignoring input
+
+============================================================
+Running: ckpt_P10_1_ms  start=Thu Nov 12 12:39:39 CST 2026
+============================================================
+[ckpt_P10_1_ms] done at: Thu Nov 12 15:24:45 CST 2026
+Best AbsRel: 0.0573 (from ema)
+
+============================================================
+Running: ckpt_P10_2_ms_unfreeze  start=Thu Nov 12 15:24:45 CST 2026
+============================================================
+[ckpt_P10_2_ms_unfreeze] done at: Thu Nov 12 18:10:10 CST 2026
+Best AbsRel: 0.0484 (from ema)
+
+All P10 done at: Thu Nov 12 18:10:10 CST 2026

@@ -1,0 +1,15 @@
+[ResNetDepth] timm default
+[ResNetDepth] chs=[64, 128, 256, 512], d=[0.3,9.5], norm=gn
+ckpt: /root/autodl-tmp/ckpt_P6_2_near2/best.pt  use=swa  epoch=swa
+color_norm=False, target=rock_garden1
+
+[rock_garden1/val] pairs: 174 (total 867, mode=uniform)
+[combined/val] total: 174, d=[0.3,9.5], scenes=['rock_garden1'], balance=False, color_norm=False
+[rock_garden1] n= 174 | AbsRel=0.0748 RMSE=0.2493 δ1=0.9551 δ2=0.9881 δ3=0.9956
+[rock_garden2/val] pairs: 61 (total 305, mode=uniform)
+[combined/val] total: 61, d=[0.3,9.5], scenes=['rock_garden2'], balance=False, color_norm=False
+[rock_garden2] n=  61 | AbsRel=0.6509 RMSE=1.9387 δ1=0.0003 δ2=0.0093 δ3=0.0651
+
+=== 汇总 ===
+          rock_garden1: AbsRel=0.0748  δ1=0.9551
+          rock_garden2: AbsRel=0.6509  δ1=0.0003

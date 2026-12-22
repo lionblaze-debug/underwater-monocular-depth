@@ -1,0 +1,15 @@
+[ResNetDepth] using timm default pretrained (network)
+[ResNetDepth] feature channels: [64, 128, 256, 512], d=[0.3, 9.5]
+[rock_garden1/val] pairs: 173 (total 867, val 173)
+  strong_aug: False, d=[0.3, 9.5]
+saved /root/autodl-tmp/viz_depth/00_LFT_13_015306.png
+saved /root/autodl-tmp/viz_depth/01_LFT_13_015312.png
+saved /root/autodl-tmp/viz_depth/02_LFT_13_015318.png
+saved /root/autodl-tmp/viz_depth/03_LFT_13_015324.png
+saved /root/autodl-tmp/viz_depth/04_LFT_13_015330.png
+saved /root/autodl-tmp/viz_depth/05_LFT_13_015336.png
+
+=== 按 GT 深度分桶的 AbsRel ===
+  [0.5, 1.0) m : AbsRel=0.3567  pixels=6333569
+  [1.0, 2.0) m : AbsRel=0.1990  pixels=24358524
+  [2.0, 3.0) m : AbsRel=0.1808  pixels=2069718

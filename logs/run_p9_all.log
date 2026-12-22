@@ -1,0 +1,15 @@
+nohup: ignoring input
+
+============================================================
+Running: ckpt_P9_1_bilinear  start=Wed Nov 11 23:57:20 CST 2026
+============================================================
+[ckpt_P9_1_bilinear] done at: Thu Nov 12 02:40:22 CST 2026
+Best AbsRel: 0.0660 (from ema)
+
+============================================================
+Running: ckpt_P9_2_edge01  start=Thu Nov 12 02:40:22 CST 2026
+============================================================
+[ckpt_P9_2_edge01] done at: Thu Nov 12 05:24:48 CST 2026
+Best AbsRel: 0.0706 (from ema)
+
+All P9 done at: Thu Nov 12 05:24:48 CST 2026

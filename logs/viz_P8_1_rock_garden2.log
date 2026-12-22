@@ -1,0 +1,23 @@
+[ResNetDepth] timm default
+[ResNetDepth] chs=[64, 128, 256, 512], d=[0.3,13.0], norm=gn
+ckpt: /root/autodl-tmp/ckpt_P8_1_4scene_d13/best.pt
+use : swa, scene=rock_garden2, d=[0.3,13.0], norm=gn
+color_norm=False, val_mode=uniform
+[rock_garden2/val] pairs: 61 (total 305, mode=uniform)
+[combined/val] total: 61, d=[0.3,13.0], scenes=['rock_garden2'], balance=False, color_norm=False
+saved /root/autodl-tmp/viz_P8_1_rock_garden2/00_LFT_16_000006.png
+saved /root/autodl-tmp/viz_P8_1_rock_garden2/01_LFT_16_000036.png
+saved /root/autodl-tmp/viz_P8_1_rock_garden2/02_LFT_16_000066.png
+
+=== 按 GT 深度分桶的 AbsRel (rock_garden2) ===
+  [0.5, 1.0) m : AbsRel=0.1926  pixels=37373
+  [1.0, 1.5) m : AbsRel=0.0785  pixels=789214
+  [1.5, 2.0) m : AbsRel=0.0736  pixels=2372870
+  [2.0, 3.0) m : AbsRel=0.0647  pixels=6079466
+  [3.0, 4.0) m : AbsRel=0.0778  pixels=1898977
+  [4.0, 5.0) m : AbsRel=0.0939  pixels=620506
+  [5.0, 6.0) m : AbsRel=0.1041  pixels=181919
+  [6.0, 8.0) m : AbsRel=0.0904  pixels=160805
+  [8.0, 10.0) m : AbsRel=0.1832  pixels=22356
+  [10.0, 12.0) m : AbsRel=0.1995  pixels=37
+  weighted AbsRel = 0.0724 (total pixels=12163523)

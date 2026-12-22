@@ -1,0 +1,102 @@
+srun: job 5291558 queued and waiting for resources
+srun: job 5291558 has been allocated resources
+===== [1/3] holdout model (last.pt / EMA) =====
+[ResNetDepth] timm default
+[ResNetDepth] chs=[64, 128, 256, 512], d=[0.3,13.0], norm=gn
+ckpt: /home/liuziang/depth_supervised_holdout/ckpt_P10_2_holdout_rg1out/last.pt
+use: ema  epoch=200  d=[0.3,13.0]  norm=gn  train_scenes=['rock_garden2', 'canyon1', 'canyon2']
+eval_scenes: ['rock_garden1', 'rock_garden2', 'canyon1', 'canyon2']
+
+[rock_garden1][uniform5][center320] n= 173 skip=  0 | AbsRel=1.2299 RMSE=2.6281 δ1=0.0362 δ2=0.1562 δ3=0.4839 RMSElog=0.7771 SiLog=0.2409 | 对齐后 AbsRel=0.1715 RMSE=0.6352 δ1=0.7565 | 6s
+[rock_garden1][uniform5][  crop704] n= 173 skip=  0 | AbsRel=1.3384 RMSE=2.5136 δ1=0.0298 δ2=0.1120 δ3=0.4344 RMSElog=0.8184 SiLog=0.2352 | 对齐后 AbsRel=0.1650 RMSE=0.5817 δ1=0.7730 | 3s
+[rock_garden1][uniform5][   pad720] n= 173 skip=  0 | AbsRel=1.3521 RMSE=2.5279 δ1=0.0286 δ2=0.1095 δ3=0.4259 RMSElog=0.8238 SiLog=0.2350 | 对齐后 AbsRel=0.1658 RMSE=0.5775 δ1=0.7705 | 3s
+[rock_garden1][     all][center320] n= 864 skip=  0 | AbsRel=1.2335 RMSE=2.6247 δ1=0.0359 δ2=0.1551 δ3=0.4801 RMSElog=0.7785 SiLog=0.2405 | 对齐后 AbsRel=0.1709 RMSE=0.6327 δ1=0.7578 | 17s
+[rock_garden1][     all][  crop704] n= 864 skip=  0 | AbsRel=1.3372 RMSE=2.5045 δ1=0.0296 δ2=0.1124 δ3=0.4337 RMSElog=0.8180 SiLog=0.2354 | 对齐后 AbsRel=0.1651 RMSE=0.5829 δ1=0.7725 | 14s
+[rock_garden1][     all][   pad720] n= 864 skip=  0 | AbsRel=1.3518 RMSE=2.5200 δ1=0.0288 δ2=0.1098 δ3=0.4248 RMSElog=0.8239 SiLog=0.2352 | 对齐后 AbsRel=0.1660 RMSE=0.5785 δ1=0.7698 | 15s
+[rock_garden2][uniform5][center320] n=  61 skip=  0 | AbsRel=0.0416 RMSE=0.1943 δ1=0.9871 δ2=0.9983 δ3=0.9998 RMSElog=0.0645 SiLog=0.0622 | 对齐后 AbsRel=0.0420 RMSE=0.1940 δ1=0.9872 | 1s
+[rock_garden2][uniform5][  crop704] n=  61 skip=  0 | AbsRel=0.0894 RMSE=0.2622 δ1=0.9495 δ2=0.9967 δ3=0.9993 RMSElog=0.1127 SiLog=0.1097 | 对齐后 AbsRel=0.0909 RMSE=0.2909 δ1=0.9545 | 1s
+[rock_garden2][uniform5][   pad720] n=  61 skip=  0 | AbsRel=0.0935 RMSE=0.2733 δ1=0.9387 δ2=0.9964 δ3=0.9992 RMSElog=0.1177 SiLog=0.1149 | 对齐后 AbsRel=0.0955 RMSE=0.3032 δ1=0.9457 | 1s
+[rock_garden2][     all][center320] n= 305 skip=  0 | AbsRel=0.0405 RMSE=0.1888 δ1=0.9870 δ2=0.9982 δ3=0.9997 RMSElog=0.0636 SiLog=0.0621 | 对齐后 AbsRel=0.0418 RMSE=0.1914 δ1=0.9870 | 4s
+[rock_garden2][     all][  crop704] n= 305 skip=  0 | AbsRel=0.0906 RMSE=0.2589 δ1=0.9483 δ2=0.9967 δ3=0.9993 RMSElog=0.1136 SiLog=0.1100 | 对齐后 AbsRel=0.0923 RMSE=0.2885 δ1=0.9521 | 5s
+[rock_garden2][     all][   pad720] n= 305 skip=  0 | AbsRel=0.0947 RMSE=0.2709 δ1=0.9366 δ2=0.9964 δ3=0.9991 RMSElog=0.1187 SiLog=0.1153 | 对齐后 AbsRel=0.0968 RMSE=0.3019 δ1=0.9423 | 6s
+[     canyon1][uniform5][center320] n= 659 skip=  0 | AbsRel=0.0321 RMSE=0.2672 δ1=0.9899 δ2=0.9973 δ3=0.9989 RMSElog=0.0555 SiLog=0.0536 | 对齐后 AbsRel=0.0326 RMSE=0.2711 δ1=0.9899 | 11s
+[     canyon1][uniform5][  crop704] n= 659 skip=  0 | AbsRel=0.0564 RMSE=0.2931 δ1=0.9773 δ2=0.9958 δ3=0.9987 RMSElog=0.0831 SiLog=0.0781 | 对齐后 AbsRel=0.0542 RMSE=0.3023 δ1=0.9764 | 11s
+[     canyon1][uniform5][   pad720] n= 659 skip=  0 | AbsRel=0.0577 RMSE=0.2990 δ1=0.9757 δ2=0.9955 δ3=0.9986 RMSElog=0.0852 SiLog=0.0803 | 对齐后 AbsRel=0.0561 RMSE=0.3094 δ1=0.9742 | 12s
+[     canyon1][     all][center320] n=3292 skip=  0 | AbsRel=0.0312 RMSE=0.2623 δ1=0.9901 δ2=0.9974 δ3=0.9989 RMSElog=0.0546 SiLog=0.0529 | 对齐后 AbsRel=0.0330 RMSE=0.2715 δ1=0.9871 | 44s
+[     canyon1][     all][  crop704] n=3292 skip=  0 | AbsRel=0.0561 RMSE=0.2921 δ1=0.9779 δ2=0.9959 δ3=0.9988 RMSElog=0.0826 SiLog=0.0775 | 对齐后 AbsRel=0.0541 RMSE=0.3018 δ1=0.9767 | 58s
+[     canyon1][     all][   pad720] n=3292 skip=  0 | AbsRel=0.0575 RMSE=0.2982 δ1=0.9760 δ2=0.9956 δ3=0.9987 RMSElog=0.0848 SiLog=0.0799 | 对齐后 AbsRel=0.0563 RMSE=0.3094 δ1=0.9741 | 62s
+[     canyon2][uniform5][center320] n= 448 skip=  0 | AbsRel=0.0348 RMSE=0.2491 δ1=0.9898 δ2=0.9978 δ3=0.9994 RMSElog=0.0574 SiLog=0.0555 | 对齐后 AbsRel=0.0364 RMSE=0.2564 δ1=0.9898 | 7s
+[     canyon2][uniform5][  crop704] n= 448 skip=  0 | AbsRel=0.0648 RMSE=0.3032 δ1=0.9759 δ2=0.9947 δ3=0.9982 RMSElog=0.0919 SiLog=0.0824 | 对齐后 AbsRel=0.0580 RMSE=0.3096 δ1=0.9790 | 8s
+[     canyon2][uniform5][   pad720] n= 448 skip=  0 | AbsRel=0.0670 RMSE=0.3117 δ1=0.9727 δ2=0.9941 δ3=0.9980 RMSElog=0.0956 SiLog=0.0863 | 对齐后 AbsRel=0.0610 RMSE=0.3180 δ1=0.9764 | 8s
+[     canyon2][     all][center320] n=2239 skip=  0 | AbsRel=0.0339 RMSE=0.2442 δ1=0.9903 δ2=0.9979 δ3=0.9994 RMSElog=0.0562 SiLog=0.0545 | 对齐后 AbsRel=0.0353 RMSE=0.2512 δ1=0.9902 | 31s
+[     canyon2][     all][  crop704] n=2239 skip=  0 | AbsRel=0.0638 RMSE=0.2991 δ1=0.9761 δ2=0.9947 δ3=0.9983 RMSElog=0.0909 SiLog=0.0815 | 对齐后 AbsRel=0.0576 RMSE=0.3034 δ1=0.9792 | 38s
+[     canyon2][     all][   pad720] n=2239 skip=  0 | AbsRel=0.0662 RMSE=0.3086 δ1=0.9730 δ2=0.9940 δ3=0.9980 RMSElog=0.0948 SiLog=0.0856 | 对齐后 AbsRel=0.0607 RMSE=0.3130 δ1=0.9766 | 39s
+
+wrote /home/liuziang/depth_supervised_holdout/logs/eval_holdout_ema.json
+===== [2/3] holdout model (swa.pt) =====
+[ResNetDepth] timm default
+[ResNetDepth] chs=[64, 128, 256, 512], d=[0.3,13.0], norm=gn
+ckpt: /home/liuziang/depth_supervised_holdout/ckpt_P10_2_holdout_rg1out/swa.pt
+use: swa  epoch=swa  d=[0.3,13.0]  norm=gn  train_scenes=['rock_garden2', 'canyon1', 'canyon2']
+eval_scenes: ['rock_garden1', 'rock_garden2', 'canyon1', 'canyon2']
+
+[rock_garden1][uniform5][center320] n= 173 skip=  0 | AbsRel=1.2273 RMSE=2.6234 δ1=0.0363 δ2=0.1572 δ3=0.4851 RMSElog=0.7761 SiLog=0.2411 | 对齐后 AbsRel=0.1716 RMSE=0.6360 δ1=0.7564 | 5s
+[rock_garden1][uniform5][  crop704] n= 173 skip=  0 | AbsRel=1.3363 RMSE=2.5107 δ1=0.0299 δ2=0.1126 δ3=0.4354 RMSElog=0.8176 SiLog=0.2352 | 对齐后 AbsRel=0.1650 RMSE=0.5820 δ1=0.7729 | 3s
+[rock_garden1][uniform5][   pad720] n= 173 skip=  0 | AbsRel=1.3499 RMSE=2.5251 δ1=0.0287 δ2=0.1100 δ3=0.4269 RMSElog=0.8230 SiLog=0.2351 | 对齐后 AbsRel=0.1658 RMSE=0.5779 δ1=0.7704 | 3s
+[rock_garden1][     all][center320] n= 864 skip=  0 | AbsRel=1.2310 RMSE=2.6202 δ1=0.0361 δ2=0.1560 δ3=0.4812 RMSElog=0.7775 SiLog=0.2407 | 对齐后 AbsRel=0.1710 RMSE=0.6336 δ1=0.7577 | 13s
+[rock_garden1][     all][  crop704] n= 864 skip=  0 | AbsRel=1.3350 RMSE=2.5016 δ1=0.0297 δ2=0.1129 δ3=0.4347 RMSElog=0.8172 SiLog=0.2355 | 对齐后 AbsRel=0.1651 RMSE=0.5833 δ1=0.7724 | 15s
+[rock_garden1][     all][   pad720] n= 864 skip=  0 | AbsRel=1.3497 RMSE=2.5172 δ1=0.0289 δ2=0.1103 δ3=0.4258 RMSElog=0.8231 SiLog=0.2353 | 对齐后 AbsRel=0.1660 RMSE=0.5788 δ1=0.7697 | 15s
+[rock_garden2][uniform5][center320] n=  61 skip=  0 | AbsRel=0.0417 RMSE=0.1946 δ1=0.9871 δ2=0.9983 δ3=0.9998 RMSElog=0.0646 SiLog=0.0622 | 对齐后 AbsRel=0.0419 RMSE=0.1939 δ1=0.9872 | 1s
+[rock_garden2][uniform5][  crop704] n=  61 skip=  0 | AbsRel=0.0888 RMSE=0.2616 δ1=0.9511 δ2=0.9967 δ3=0.9993 RMSElog=0.1121 SiLog=0.1094 | 对齐后 AbsRel=0.0906 RMSE=0.2896 δ1=0.9550 | 1s
+[rock_garden2][uniform5][   pad720] n=  61 skip=  0 | AbsRel=0.0930 RMSE=0.2728 δ1=0.9403 δ2=0.9964 δ3=0.9992 RMSElog=0.1171 SiLog=0.1146 | 对齐后 AbsRel=0.0952 RMSE=0.3019 δ1=0.9462 | 1s
+[rock_garden2][     all][center320] n= 305 skip=  0 | AbsRel=0.0405 RMSE=0.1890 δ1=0.9870 δ2=0.9982 δ3=0.9997 RMSElog=0.0637 SiLog=0.0621 | 对齐后 AbsRel=0.0417 RMSE=0.1913 δ1=0.9870 | 4s
+[rock_garden2][     all][  crop704] n= 305 skip=  0 | AbsRel=0.0900 RMSE=0.2583 δ1=0.9500 δ2=0.9967 δ3=0.9993 RMSElog=0.1130 SiLog=0.1097 | 对齐后 AbsRel=0.0921 RMSE=0.2873 δ1=0.9525 | 6s
+[rock_garden2][     all][   pad720] n= 305 skip=  0 | AbsRel=0.0942 RMSE=0.2704 δ1=0.9384 δ2=0.9964 δ3=0.9991 RMSElog=0.1181 SiLog=0.1150 | 对齐后 AbsRel=0.0965 RMSE=0.3007 δ1=0.9428 | 6s
+[     canyon1][uniform5][center320] n= 659 skip=  0 | AbsRel=0.0321 RMSE=0.2672 δ1=0.9899 δ2=0.9973 δ3=0.9989 RMSElog=0.0555 SiLog=0.0536 | 对齐后 AbsRel=0.0325 RMSE=0.2709 δ1=0.9899 | 9s
+[     canyon1][uniform5][  crop704] n= 659 skip=  0 | AbsRel=0.0559 RMSE=0.2926 δ1=0.9775 δ2=0.9958 δ3=0.9987 RMSElog=0.0827 SiLog=0.0779 | 对齐后 AbsRel=0.0541 RMSE=0.3020 δ1=0.9765 | 11s
+[     canyon1][uniform5][   pad720] n= 659 skip=  0 | AbsRel=0.0572 RMSE=0.2986 δ1=0.9759 δ2=0.9955 δ3=0.9986 RMSElog=0.0848 SiLog=0.0802 | 对齐后 AbsRel=0.0560 RMSE=0.3092 δ1=0.9743 | 11s
+[     canyon1][     all][center320] n=3292 skip=  0 | AbsRel=0.0312 RMSE=0.2623 δ1=0.9901 δ2=0.9974 δ3=0.9989 RMSElog=0.0546 SiLog=0.0529 | 对齐后 AbsRel=0.0330 RMSE=0.2714 δ1=0.9871 | 41s
+[     canyon1][     all][  crop704] n=3292 skip=  0 | AbsRel=0.0556 RMSE=0.2917 δ1=0.9781 δ2=0.9959 δ3=0.9988 RMSElog=0.0822 SiLog=0.0774 | 对齐后 AbsRel=0.0540 RMSE=0.3017 δ1=0.9768 | 58s
+[     canyon1][     all][   pad720] n=3292 skip=  0 | AbsRel=0.0571 RMSE=0.2977 δ1=0.9762 δ2=0.9956 δ3=0.9987 RMSElog=0.0844 SiLog=0.0798 | 对齐后 AbsRel=0.0562 RMSE=0.3093 δ1=0.9742 | 59s
+[     canyon2][uniform5][center320] n= 448 skip=  0 | AbsRel=0.0347 RMSE=0.2490 δ1=0.9899 δ2=0.9978 δ3=0.9994 RMSElog=0.0573 SiLog=0.0554 | 对齐后 AbsRel=0.0363 RMSE=0.2562 δ1=0.9898 | 6s
+[     canyon2][uniform5][  crop704] n= 448 skip=  0 | AbsRel=0.0640 RMSE=0.3024 δ1=0.9763 δ2=0.9947 δ3=0.9982 RMSElog=0.0913 SiLog=0.0821 | 对齐后 AbsRel=0.0577 RMSE=0.3087 δ1=0.9791 | 8s
+[     canyon2][uniform5][   pad720] n= 448 skip=  0 | AbsRel=0.0662 RMSE=0.3109 δ1=0.9732 δ2=0.9941 δ3=0.9980 RMSElog=0.0949 SiLog=0.0861 | 对齐后 AbsRel=0.0607 RMSE=0.3171 δ1=0.9765 | 8s
+[     canyon2][     all][center320] n=2239 skip=  0 | AbsRel=0.0339 RMSE=0.2442 δ1=0.9903 δ2=0.9979 δ3=0.9994 RMSElog=0.0562 SiLog=0.0545 | 对齐后 AbsRel=0.0353 RMSE=0.2511 δ1=0.9902 | 30s
+[     canyon2][     all][  crop704] n=2239 skip=  0 | AbsRel=0.0631 RMSE=0.2984 δ1=0.9765 δ2=0.9947 δ3=0.9983 RMSElog=0.0902 SiLog=0.0812 | 对齐后 AbsRel=0.0574 RMSE=0.3026 δ1=0.9793 | 39s
+[     canyon2][     all][   pad720] n=2239 skip=  0 | AbsRel=0.0654 RMSE=0.3079 δ1=0.9735 δ2=0.9940 δ3=0.9980 RMSElog=0.0941 SiLog=0.0854 | 对齐后 AbsRel=0.0605 RMSE=0.3122 δ1=0.9767 | 40s
+
+wrote /home/liuziang/depth_supervised_holdout/logs/eval_holdout_swa.json
+===== [3/3] reference P10_2 (4 场景训练，含 rock_garden1) EMA =====
+[ResNetDepth] timm default
+[ResNetDepth] chs=[64, 128, 256, 512], d=[0.3,13.0], norm=gn
+ckpt: /home/liuziang/depth_supervised_holdout/ref/P10_2_best.pt
+use: ema  epoch=200  d=[0.3,13.0]  norm=gn  train_scenes=['rock_garden1', 'rock_garden2', 'canyon1', 'canyon2']
+eval_scenes: ['rock_garden1', 'rock_garden2', 'canyon1', 'canyon2']
+
+[rock_garden1][uniform5][center320] n= 173 skip=  0 | AbsRel=0.0465 RMSE=0.1737 δ1=0.9793 δ2=0.9939 δ3=0.9979 RMSElog=0.0750 SiLog=0.0716 | 对齐后 AbsRel=0.0449 RMSE=0.1700 δ1=0.9796 | 4s
+[rock_garden1][uniform5][  crop704] n= 173 skip=  0 | AbsRel=0.1616 RMSE=0.5104 δ1=0.7090 δ2=0.9360 δ3=0.9845 RMSElog=0.2318 SiLog=0.1839 | 对齐后 AbsRel=0.1386 RMSE=0.4261 δ1=0.8176 | 3s
+[rock_garden1][uniform5][   pad720] n= 173 skip=  0 | AbsRel=0.1697 RMSE=0.5374 δ1=0.6839 δ2=0.9189 δ3=0.9813 RMSElog=0.2454 SiLog=0.1913 | 对齐后 AbsRel=0.1443 RMSE=0.4415 δ1=0.7996 | 3s
+[rock_garden1][     all][center320] n= 864 skip=  0 | AbsRel=0.0464 RMSE=0.1732 δ1=0.9797 δ2=0.9940 δ3=0.9979 RMSElog=0.0749 SiLog=0.0716 | 对齐后 AbsRel=0.0456 RMSE=0.1715 δ1=0.9789 | 12s
+[rock_garden1][     all][  crop704] n= 864 skip=  0 | AbsRel=0.1612 RMSE=0.5085 δ1=0.7114 δ2=0.9371 δ3=0.9844 RMSElog=0.2313 SiLog=0.1839 | 对齐后 AbsRel=0.1380 RMSE=0.4248 δ1=0.8201 | 14s
+[rock_garden1][     all][   pad720] n= 864 skip=  0 | AbsRel=0.1693 RMSE=0.5352 δ1=0.6860 δ2=0.9197 δ3=0.9812 RMSElog=0.2448 SiLog=0.1912 | 对齐后 AbsRel=0.1439 RMSE=0.4404 δ1=0.8005 | 15s
+[rock_garden2][uniform5][center320] n=  61 skip=  0 | AbsRel=0.0593 RMSE=0.2463 δ1=0.9754 δ2=0.9981 δ3=0.9998 RMSElog=0.0841 SiLog=0.0819 | 对齐后 AbsRel=0.0619 RMSE=0.2559 δ1=0.9736 | 1s
+[rock_garden2][uniform5][  crop704] n=  61 skip=  0 | AbsRel=0.1252 RMSE=0.3625 δ1=0.8584 δ2=0.9930 δ3=0.9989 RMSElog=0.1551 SiLog=0.1453 | 对齐后 AbsRel=0.1215 RMSE=0.3798 δ1=0.8583 | 1s
+[rock_garden2][uniform5][   pad720] n=  61 skip=  0 | AbsRel=0.1325 RMSE=0.3804 δ1=0.8372 δ2=0.9912 δ3=0.9987 RMSElog=0.1635 SiLog=0.1519 | 对齐后 AbsRel=0.1276 RMSE=0.3964 δ1=0.8388 | 2s
+[rock_garden2][     all][center320] n= 305 skip=  0 | AbsRel=0.0605 RMSE=0.2462 δ1=0.9745 δ2=0.9982 δ3=0.9999 RMSElog=0.0849 SiLog=0.0821 | 对齐后 AbsRel=0.0622 RMSE=0.2529 δ1=0.9737 | 4s
+[rock_garden2][     all][  crop704] n= 305 skip=  0 | AbsRel=0.1251 RMSE=0.3602 δ1=0.8574 δ2=0.9929 δ3=0.9989 RMSElog=0.1548 SiLog=0.1451 | 对齐后 AbsRel=0.1215 RMSE=0.3787 δ1=0.8587 | 6s
+[rock_garden2][     all][   pad720] n= 305 skip=  0 | AbsRel=0.1327 RMSE=0.3787 δ1=0.8365 δ2=0.9912 δ3=0.9988 RMSElog=0.1635 SiLog=0.1519 | 对齐后 AbsRel=0.1277 RMSE=0.3951 δ1=0.8397 | 6s
+[     canyon1][uniform5][center320] n= 659 skip=  0 | AbsRel=0.0457 RMSE=0.3428 δ1=0.9811 δ2=0.9956 δ3=0.9982 RMSElog=0.0730 SiLog=0.0703 | 对齐后 AbsRel=0.0479 RMSE=0.3555 δ1=0.9768 | 9s
+[     canyon1][uniform5][  crop704] n= 659 skip=  0 | AbsRel=0.1406 RMSE=0.6701 δ1=0.7813 δ2=0.9516 δ3=0.9895 RMSElog=0.1899 SiLog=0.1404 | 对齐后 AbsRel=0.1072 RMSE=0.5742 δ1=0.8881 | 11s
+[     canyon1][uniform5][   pad720] n= 659 skip=  0 | AbsRel=0.1495 RMSE=0.7046 δ1=0.7551 δ2=0.9405 δ3=0.9864 RMSElog=0.2017 SiLog=0.1444 | 对齐后 AbsRel=0.1105 RMSE=0.5874 δ1=0.8799 | 12s
+[     canyon1][     all][center320] n=3292 skip=  0 | AbsRel=0.0457 RMSE=0.3414 δ1=0.9809 δ2=0.9956 δ3=0.9983 RMSElog=0.0727 SiLog=0.0700 | 对齐后 AbsRel=0.0481 RMSE=0.3553 δ1=0.9753 | 41s
+[     canyon1][     all][  crop704] n=3292 skip=  0 | AbsRel=0.1403 RMSE=0.6695 δ1=0.7837 δ2=0.9518 δ3=0.9894 RMSElog=0.1895 SiLog=0.1403 | 对齐后 AbsRel=0.1073 RMSE=0.5737 δ1=0.8883 | 58s
+[     canyon1][     all][   pad720] n=3292 skip=  0 | AbsRel=0.1492 RMSE=0.7040 δ1=0.7577 δ2=0.9411 δ3=0.9863 RMSElog=0.2012 SiLog=0.1443 | 对齐后 AbsRel=0.1107 RMSE=0.5875 δ1=0.8802 | 62s
+[     canyon2][uniform5][center320] n= 448 skip=  0 | AbsRel=0.0485 RMSE=0.3221 δ1=0.9808 δ2=0.9962 δ3=0.9990 RMSElog=0.0755 SiLog=0.0732 | 对齐后 AbsRel=0.0506 RMSE=0.3324 δ1=0.9799 | 7s
+[     canyon2][uniform5][  crop704] n= 448 skip=  0 | AbsRel=0.0990 RMSE=0.5026 δ1=0.9233 δ2=0.9879 δ3=0.9965 RMSElog=0.1356 SiLog=0.1232 | 对齐后 AbsRel=0.0950 RMSE=0.4853 δ1=0.9267 | 8s
+[     canyon2][uniform5][   pad720] n= 448 skip=  0 | AbsRel=0.1023 RMSE=0.5157 δ1=0.9165 δ2=0.9871 δ3=0.9963 RMSElog=0.1396 SiLog=0.1259 | 对齐后 AbsRel=0.0975 RMSE=0.4941 δ1=0.9224 | 8s
+[     canyon2][     all][center320] n=2239 skip=  0 | AbsRel=0.0482 RMSE=0.3218 δ1=0.9810 δ2=0.9962 δ3=0.9990 RMSElog=0.0751 SiLog=0.0730 | 对齐后 AbsRel=0.0502 RMSE=0.3312 δ1=0.9802 | 29s
+[     canyon2][     all][  crop704] n=2239 skip=  0 | AbsRel=0.0991 RMSE=0.5017 δ1=0.9227 δ2=0.9878 δ3=0.9965 RMSElog=0.1356 SiLog=0.1230 | 对齐后 AbsRel=0.0949 RMSE=0.4844 δ1=0.9266 | 38s
+[     canyon2][     all][   pad720] n=2239 skip=  0 | AbsRel=0.1025 RMSE=0.5146 δ1=0.9160 δ2=0.9870 δ3=0.9963 RMSElog=0.1397 SiLog=0.1257 | 对齐后 AbsRel=0.0975 RMSE=0.4932 δ1=0.9221 | 40s
+
+wrote /home/liuziang/depth_supervised_holdout/logs/eval_ref_p10_2.json
+EVAL DONE

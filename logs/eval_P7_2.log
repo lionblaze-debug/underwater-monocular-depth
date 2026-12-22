@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/root/autodl-tmp/eval_multi_scene.py", line 76, in <module>
+    main()
+  File "/root/autodl-tmp/eval_multi_scene.py", line 30, in main
+    a["backbone"], pretrained=False,
+KeyError: 'backbone'

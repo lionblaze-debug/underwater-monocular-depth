@@ -1,0 +1,33 @@
+########## 深度分布统计 ##########
+
+=== rock_garden1 (867 depth) ===
+  1/50/99: [0.765, 1.520, 5.273]  valid=0.818  d_max=OK
+
+=== rock_garden2 (305 depth) ===
+  1/50/99: [1.000, 1.865, 5.724]  valid=0.935  d_max=OK
+
+=== canyon1 (3802 depth) ===
+  1/50/99: [1.379, 2.758, 12.221]  valid=0.771  d_max=EXTEND
+
+=== canyon2 (2362 depth) ===
+  1/50/99: [1.090, 2.584, 12.542]  valid=0.860  d_max=EXTEND
+
+########## P7-1 raw zero-shot ##########
+===== [raw] rock_garden1 =====
+          rock_garden1: AbsRel=0.0561  δ1=0.9697
+===== [raw] rock_garden2 =====
+          rock_garden2: AbsRel=0.5610  δ1=0.0091
+===== [raw] canyon1 =====
+               canyon1: AbsRel=0.5516  δ1=0.0543
+===== [raw] canyon2 =====
+               canyon2: AbsRel=0.4670  δ1=0.1697
+
+########## P7-1 colornorm zero-shot ##########
+===== [colornorm] rock_garden1 =====
+          rock_garden1: AbsRel=0.0561  δ1=0.9697
+===== [colornorm] rock_garden2 =====
+          rock_garden2: AbsRel=0.0603  δ1=0.9756
+===== [colornorm] canyon1 =====
+               canyon1: AbsRel=0.7031  δ1=0.0037
+===== [colornorm] canyon2 =====
+               canyon2: AbsRel=0.6024  δ1=0.0283

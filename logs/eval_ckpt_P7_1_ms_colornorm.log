@@ -1,0 +1,23 @@
+[ResNetDepth] timm default
+[ResNetDepth] chs=[64, 128, 256, 512], d=[0.3,9.5], norm=gn
+ckpt: /root/autodl-tmp/ckpt_P7_1_ms_colornorm/best.pt  use=swa  epoch=150
+color_norm=False, target=rock_garden1
+
+[rock_garden1/val] pairs: 174 (total 867, mode=uniform)
+[combined/val] total: 174, d=[0.3,9.5], scenes=['rock_garden1'], balance=False, color_norm=False
+[rock_garden1] n= 174 | AbsRel=0.0561 RMSE=0.2030 δ1=0.9697 δ2=0.9910 δ3=0.9970
+[rock_garden2/val] pairs: 61 (total 305, mode=uniform)
+[combined/val] total: 61, d=[0.3,9.5], scenes=['rock_garden2'], balance=False, color_norm=False
+[rock_garden2] n=  61 | AbsRel=0.5610 RMSE=1.7020 δ1=0.0091 δ2=0.0950 δ3=0.2842
+[canyon1/val] pairs: 761 (total 3802, mode=uniform)
+[combined/val] total: 761, d=[0.3,9.5], scenes=['canyon1'], balance=False, color_norm=False
+[canyon1] n= 761 | AbsRel=0.5516 RMSE=2.7983 δ1=0.0543 δ2=0.1457 δ3=0.3079
+[canyon2/val] pairs: 473 (total 2362, mode=uniform)
+[combined/val] total: 473, d=[0.3,9.5], scenes=['canyon2'], balance=False, color_norm=False
+[canyon2] n= 473 | AbsRel=0.4670 RMSE=2.1154 δ1=0.1697 δ2=0.3077 δ3=0.4607
+
+=== 汇总 ===
+          rock_garden1: AbsRel=0.0561  δ1=0.9697
+          rock_garden2: AbsRel=0.5610  δ1=0.0091
+               canyon1: AbsRel=0.5516  δ1=0.0543
+               canyon2: AbsRel=0.4670  δ1=0.1697

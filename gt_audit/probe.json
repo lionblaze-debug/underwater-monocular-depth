@@ -1,0 +1,305 @@
+{
+ "frames": [
+  {
+   "scene": "rock_garden1",
+   "frame": "LFT_13_011142",
+   "md5_LFT": "25c7ce7fd043",
+   "md5_RGT": "45c3a44c6fa2",
+   "same_file": false,
+   "mae_LFT_RGT": 31.557420789930557,
+   "mae_LFT_RGT_shift": null,
+   "global_shift_quarterres": {
+    "dx": -160,
+    "dy": -32,
+    "mae": 21.09
+   },
+   "gradcorr": {
+    "identity": -0.1072,
+    "fliplr": -0.1024,
+    "flipud": -0.0397,
+    "rot180": -0.0412
+   },
+   "n_patch_matches": 46,
+   "patch_fit": {
+    "a": -101.53471583055766,
+    "b": 85.2828135223573,
+    "a_over_fxB": -0.20307341488230196,
+    "r2": 0.11734167934321749,
+    "meas_median": 27.0,
+    "impl_median": 320.4134220793393,
+    "ratio_median": 0.12010394071238284,
+    "ratio_iqr": [
+     -0.10365450332194526,
+     0.3345414001239991
+    ],
+    "dy_median": -1.0,
+    "dy_std": 10.328535178881799,
+    "ncc_median": 0.6300697922706604
+   }
+  },
+  {
+   "scene": "rock_garden1",
+   "frame": "LFT_13_013218",
+   "md5_LFT": "ed0a5afe1b7f",
+   "md5_RGT": "09e6c1340f8e",
+   "same_file": false,
+   "mae_LFT_RGT": 32.58576171875,
+   "mae_LFT_RGT_shift": null,
+   "global_shift_quarterres": {
+    "dx": -160,
+    "dy": -32,
+    "mae": 20.15
+   },
+   "gradcorr": {
+    "identity": -0.1309,
+    "fliplr": -0.035,
+    "flipud": 0.0746,
+    "rot180": 0.0559
+   },
+   "n_patch_matches": 37,
+   "patch_fit": {
+    "a": -121.53561611112615,
+    "b": 124.26596152174824,
+    "a_over_fxB": -0.2430760000815708,
+    "r2": 0.053650697604693764,
+    "meas_median": 32.0,
+    "impl_median": 377.1758049067968,
+    "ratio_median": 0.0944522272540133,
+    "ratio_iqr": [
+     -0.09385935826423461,
+     0.32002943153541036
+    ],
+    "dy_median": 2.0,
+    "dy_std": 9.222198264661447,
+    "ncc_median": 0.5476797819137573
+   }
+  },
+  {
+   "scene": "rock_garden1",
+   "frame": "LFT_13_016338",
+   "md5_LFT": "ae68ef2b1748",
+   "md5_RGT": "8c1a8de27c22",
+   "same_file": false,
+   "mae_LFT_RGT": 28.666549479166665,
+   "mae_LFT_RGT_shift": null,
+   "global_shift_quarterres": {
+    "dx": -160,
+    "dy": -32,
+    "mae": 23.31
+   },
+   "gradcorr": {
+    "identity": -0.1083,
+    "fliplr": -0.0061,
+    "flipud": 0.0013,
+    "rot180": 0.0943
+   },
+   "n_patch_matches": 40,
+   "patch_fit": {
+    "a": 22.60342193299029,
+    "b": -2.231876743492802,
+    "a_over_fxB": 0.04520773060140302,
+    "r2": 0.0035592774819245276,
+    "meas_median": 54.0,
+    "impl_median": 675.981825203377,
+    "ratio_median": 0.08115751047722713,
+    "ratio_iqr": [
+     -0.12112491606266632,
+     0.17312287588383726
+    ],
+    "dy_median": 5.0,
+    "dy_std": 8.987630388483941,
+    "ncc_median": 0.6467876136302948
+   }
+  },
+  {
+   "scene": "rock_garden2",
+   "frame": "LFT_16_000006",
+   "md5_LFT": "e8dd5a4b6b33",
+   "md5_RGT": "cd81c3fe7b6b",
+   "same_file": false,
+   "mae_LFT_RGT": 37.59904296875,
+   "mae_LFT_RGT_shift": null,
+   "global_shift_quarterres": {
+    "dx": -148,
+    "dy": -32,
+    "mae": 19.62
+   },
+   "gradcorr": {
+    "identity": -0.1216,
+    "fliplr": -0.1103,
+    "flipud": -0.0518,
+    "rot180": -0.0325
+   },
+   "n_patch_matches": 37,
+   "patch_fit": {
+    "a": -6.336926512643344,
+    "b": -4.632500610415239,
+    "a_over_fxB": -0.012674101623805301,
+    "r2": 0.00012371763809782,
+    "meas_median": -24.0,
+    "impl_median": 212.39116566535125,
+    "ratio_median": -0.09564642830545493,
+    "ratio_iqr": [
+     -0.29669286940307577,
+     0.14958299879705209
+    ],
+    "dy_median": 6.0,
+    "dy_std": 8.53129845472504,
+    "ncc_median": 0.5677856802940369
+   }
+  },
+  {
+   "scene": "rock_garden2",
+   "frame": "LFT_16_001098",
+   "md5_LFT": "10d94af735d4",
+   "md5_RGT": "e4ef6bf7417f",
+   "same_file": false,
+   "mae_LFT_RGT": 40.038401692708334,
+   "mae_LFT_RGT_shift": null,
+   "global_shift_quarterres": {
+    "dx": -160,
+    "dy": -32,
+    "mae": 25.03
+   },
+   "gradcorr": {
+    "identity": -0.1204,
+    "fliplr": -0.005,
+    "flipud": -0.0782,
+    "rot180": 0.1001
+   },
+   "n_patch_matches": 39,
+   "patch_fit": {
+    "a": -53.566554483767185,
+    "b": 26.50782937961655,
+    "a_over_fxB": -0.10713521039100288,
+    "r2": 0.007748853959810953,
+    "meas_median": 10.0,
+    "impl_median": 252.1676299441304,
+    "ratio_median": 0.06206154484759726,
+    "ratio_iqr": [
+     -0.2517447135510616,
+     0.286543454865677
+    ],
+    "dy_median": 4.0,
+    "dy_std": 9.531290383990928,
+    "ncc_median": 0.5022678375244141
+   }
+  },
+  {
+   "scene": "canyon1",
+   "frame": "LFT_01_000006",
+   "md5_LFT": "7f17d95b6815",
+   "md5_RGT": "d350cbd90019",
+   "same_file": false,
+   "mae_LFT_RGT": 13.970804036458333,
+   "mae_LFT_RGT_shift": null,
+   "global_shift_quarterres": {
+    "dx": -116,
+    "dy": -32,
+    "mae": 5.9
+   },
+   "gradcorr": {
+    "identity": -0.1559,
+    "fliplr": -0.0406,
+    "flipud": -0.0856,
+    "rot180": -0.0443
+   },
+   "n_patch_matches": 7
+  },
+  {
+   "scene": "canyon1",
+   "frame": "LFT_01_013692",
+   "md5_LFT": "eae06555c7b1",
+   "md5_RGT": "fd0c407e6b47",
+   "same_file": false,
+   "mae_LFT_RGT": 34.447591145833336,
+   "mae_LFT_RGT_shift": null,
+   "global_shift_quarterres": {
+    "dx": -160,
+    "dy": -8,
+    "mae": 18.85
+   },
+   "gradcorr": {
+    "identity": -0.118,
+    "fliplr": -0.0174,
+    "flipud": -0.0836,
+    "rot180": 0.0654
+   },
+   "n_patch_matches": 46,
+   "patch_fit": {
+    "a": -147.69640432537562,
+    "b": 96.45289306799317,
+    "a_over_fxB": -0.2953986028014719,
+    "r2": 0.050029243117147626,
+    "meas_median": 7.0,
+    "impl_median": 314.2821882785055,
+    "ratio_median": 0.01720697799141228,
+    "ratio_iqr": [
+     -0.21675351913025542,
+     0.2581082714928848
+    ],
+    "dy_median": 3.0,
+    "dy_std": 9.541472503892313,
+    "ncc_median": 0.47162753343582153
+   }
+  },
+  {
+   "scene": "canyon2",
+   "frame": "LFT_03_005670",
+   "md5_LFT": "f798dabd27ac",
+   "md5_RGT": "2586296c0109",
+   "same_file": false,
+   "mae_LFT_RGT": 31.827916666666667,
+   "mae_LFT_RGT_shift": null,
+   "global_shift_quarterres": {
+    "dx": -128,
+    "dy": -32,
+    "mae": 23.66
+   },
+   "gradcorr": {
+    "identity": -0.1643,
+    "fliplr": 0.0793,
+    "flipud": -0.0281,
+    "rot180": 0.0008
+   },
+   "n_patch_matches": 28,
+   "patch_fit": {
+    "a": -10.291032280007803,
+    "b": 6.990942466144902,
+    "a_over_fxB": -0.020582468278659765,
+    "r2": 0.000805570199866934,
+    "meas_median": -10.0,
+    "impl_median": 198.3148595169812,
+    "ratio_median": -0.05599527281010949,
+    "ratio_iqr": [
+     -0.1886285225057413,
+     0.2225421408490541
+    ],
+    "dy_median": 3.0,
+    "dy_std": 9.484681527255903,
+    "ncc_median": 0.4693128913640976
+   }
+  },
+  {
+   "scene": "canyon2",
+   "frame": "LFT_03_014172",
+   "md5_LFT": "621c3c5dd256",
+   "md5_RGT": "a3ca4c822c2f",
+   "same_file": false,
+   "mae_LFT_RGT": 17.608080512152778,
+   "mae_LFT_RGT_shift": null,
+   "global_shift_quarterres": {
+    "dx": -84,
+    "dy": 32,
+    "mae": 12.93
+   },
+   "gradcorr": {
+    "identity": -0.0808,
+    "fliplr": NaN,
+    "flipud": NaN,
+    "rot180": NaN
+   },
+   "n_patch_matches": 0
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# 模型权重：单文件 132 MB / 196 MB，超过 GitHub 单文件 100 MB 上限
+*.pt
+*.pth
+*.ckpt
+weights/*.pt
+
+# 训练输出目录
+ckpt_*/
+checkpoints*/
+results/
+outputs/
+
+# 数据集（从 FLSea 官网下载，本地保留，不入库）
+FLSea/
+UVMulti/
+data/
+archive/
+
+# 审计过程的临时脚本与中间产物
+.audit/
+.audit/out/
+
+# 工具与系统文件
+.trae/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,1732 @@
+{
+ "frames": [
+  {
+   "scene": "rock_garden1",
+   "frame": "LFT_13_011142",
+   "cost_zero": 36.204,
+   "cost_best": 11.933,
+   "dx": 2,
+   "dy": -18,
+   "mode": "rot180",
+   "improve_pct": 67.04,
+   "cost_random": 41.248,
+   "cost_dy_only": {
+    "-20": 43.588,
+    "-10": 39.886,
+    "0": 36.204,
+    "10": 33.104,
+    "20": 30.879
+   }
+  },
+  {
+   "scene": "rock_garden1",
+   "frame": "LFT_13_011364",
+   "cost_zero": 25.546,
+   "cost_best": 8.441,
+   "dx": 46,
+   "dy": -22,
+   "mode": "flipud",
+   "improve_pct": 66.96,
+   "cost_random": 27.254,
+   "cost_dy_only": {
+    "-20": 29.797,
+    "-10": 27.53,
+    "0": 25.546,
+    "10": 24.08,
+    "20": 23.29
+   }
+  },
+  {
+   "scene": "rock_garden1",
+   "frame": "LFT_13_011592",
+   "cost_zero": 34.882,
+   "cost_best": 6.685,
+   "dx": 44,
+   "dy": 48,
+   "mode": "fliplr",
+   "improve_pct": 80.84,
+   "cost_random": 35.036,
+   "cost_dy_only": {
+    "-20": 39.259,
+    "-10": 36.904,
+    "0": 34.882,
+    "10": 33.365,
+    "20": 32.134
+   }
+  },
+  {
+   "scene": "rock_garden1",
+   "frame": "LFT_13_011814",
+   "cost_zero": 28.666,
+   "cost_best": 6.383,
+   "dx": 44,
+   "dy": 48,
+   "mode": "rot180",
+   "improve_pct": 77.73,
+   "cost_random": 35.754,
+   "cost_dy_only": {
+    "-20": 34.004,
+    "-10": 31.426,
+    "0": 28.666,
+    "10": 26.137,
+    "20": 24.068
+   }
+  },
+  {
+   "scene": "rock_garden1",
+   "frame": "LFT_13_012042",
+   "cost_zero": 18.2,
+   "cost_best": 10.737,
+   "dx": 14,
+   "dy": 8,
+   "mode": "rot180",
+   "improve_pct": 41.0,
+   "cost_random": 25.368,
+   "cost_dy_only": {
+    "-20": 23.136,
+    "-10": 20.474,
+    "0": 18.2,
+    "10": 16.688,
+    "20": 15.676
+   }
+  },
+  {
+   "scene": "rock_garden1",
+   "frame": "LFT_13_012270",
+   "cost_zero": 18.844,
+   "cost_best": 13.36,
+   "dx": -16,
+   "dy": 48,
+   "mode": "identity",
+   "improve_pct": 29.1,
+   "cost_random": 27.622,
+   "cost_dy_only": {
+    "-20": 24.443,
+    "-10": 21.298,
+    "0": 18.844,
+    "10": 16.909,
+    "20": 15.324
+   }
+  },
+  {
+   "scene": "rock_garden1",
+   "frame": "LFT_13_012492",
+   "cost_zero": 23.293,
+   "cost_best": 8.916,
+   "dx": -48,
+   "dy": 44,
+   "mode": "rot180",
+   "improve_pct": 61.72,
+   "cost_random": 29.98,
+   "cost_dy_only": {
+    "-20": 27.914,
+    "-10": 25.505,
+    "0": 23.293,
+    "10": 21.874,
+    "20": 20.439
+   }
+  },
+  {
+   "scene": "rock_garden1",
+   "frame": "LFT_13_012720",
+   "cost_zero": 33.743,
+   "cost_best": 14.94,
+   "dx": -48,
+   "dy": 46,
+   "mode": "fliplr",
+   "improve_pct": 55.72,
+   "cost_random": 43.094,
+   "cost_dy_only": {
+    "-20": 40.063,
+    "-10": 36.745,
+    "0": 33.743,
+    "10": 31.015,
+    "20": 28.511
+   }
+  },
+  {
+   "scene": "rock_garden1",
+   "frame": "LFT_13_012948",
+   "cost_zero": 45.082,
+   "cost_best": 10.823,
+   "dx": -36,
+   "dy": 48,
+   "mode": "rot180",
+   "improve_pct": 75.99,
+   "cost_random": 54.683,
+   "cost_dy_only": {
+    "-20": 51.259,
+    "-10": 48.133,
+    "0": 45.082,
+    "10": 42.183,
+    "20": 39.604
+   }
+  },
+  {
+   "scene": "rock_garden1",
+   "frame": "LFT_13_013170",
+   "cost_zero": 46.063,
+   "cost_best": 16.394,
+   "dx": 44,
+   "dy": 38,
+   "mode": "fliplr",
+   "improve_pct": 64.41,
+   "cost_random": 58.847,
+   "cost_dy_only": {
+    "-20": 53.904,
+    "-10": 49.899,
+    "0": 46.063,
+    "10": 42.682,
+    "20": 39.521
+   }
+  },
+  {
+   "scene": "rock_garden1",
+   "frame": "LFT_13_013398",
+   "cost_zero": 42.308,
+   "cost_best": 12.825,
+   "dx": -34,
+   "dy": 48,
+   "mode": "fliplr",
+   "improve_pct": 69.69,
+   "cost_random": 55.707,
+   "cost_dy_only": {
+    "-20": 51.555,
+    "-10": 46.745,
+    "0": 42.308,
+    "10": 38.381,
+    "20": 34.852
+   }
+  },
+  {
+   "scene": "rock_garden1",
+   "frame": "LFT_13_013626",
+   "cost_zero": 45.695,
+   "cost_best": 27.909,
+   "dx": -48,
+   "dy": 48,
+   "mode": "fliplr",
+   "improve_pct": 38.92,
+   "cost_random": 55.384,
+   "cost_dy_only": {
+    "-20": 53.904,
+    "-10": 49.772,
+    "0": 45.695,
+    "10": 42.022,
+    "20": 38.424
+   }
+  },
+  {
+   "scene": "rock_garden1",
+   "frame": "LFT_13_013848",
+   "cost_zero": 53.457,
+   "cost_best": 18.682,
+   "dx": 40,
+   "dy": 48,
+   "mode": "rot180",
+   "improve_pct": 65.05,
+   "cost_random": 62.146,
+   "cost_dy_only": {
+    "-20": 64.317,
+    "-10": 58.622,
+    "0": 53.457,
+    "10": 49.548,
+    "20": 45.993
+   }
+  },
+  {
+   "scene": "rock_garden1",
+   "frame": "LFT_13_014076",
+   "cost_zero": 42.629,
+   "cost_best": 25.241,
+   "dx": 48,
+   "dy": 48,
+   "mode": "fliplr",
+   "improve_pct": 40.79,
+   "cost_random": 47.083,
+   "cost_dy_only": {
+    "-20": 50.448,
+    "-10": 46.519,
+    "0": 42.629,
+    "10": 39.69,
+    "20": 37.334
+   }
+  },
+  {
+   "scene": "rock_garden1",
+   "frame": "LFT_13_014304",
+   "cost_zero": 40.511,
+   "cost_best": 8.231,
+   "dx": -20,
+   "dy": 48,
+   "mode": "rot180",
+   "improve_pct": 79.68,
+   "cost_random": 46.16,
+   "cost_dy_only": {
+    "-20": 46.82,
+    "-10": 43.66,
+    "0": 40.511,
+    "10": 37.95,
+    "20": 35.756
+   }
+  },
+  {
+   "scene": "rock_garden1",
+   "frame": "LFT_13_014526",
+   "cost_zero": 36.765,
+   "cost_best": 15.226,
+   "dx": 48,
+   "dy": 48,
+   "mode": "rot180",
+   "improve_pct": 58.58,
+   "cost_random": 37.614,
+   "cost_dy_only": {
+    "-20": 40.125,
+    "-10": 38.403,
+    "0": 36.765,
+    "10": 35.708,
+    "20": 35.069
+   }
+  },
+  {
+   "scene": "rock_garden1",
+   "frame": "LFT_13_014754",
+   "cost_zero": 28.735,
+   "cost_best": 7.433,
+   "dx": -46,
+   "dy": 48,
+   "mode": "flipud",
+   "improve_pct": 74.13,
+   "cost_random": 31.265,
+   "cost_dy_only": {
+    "-20": 31.756,
+    "-10": 29.965,
+    "0": 28.735,
+    "10": 27.515,
+    "20": 26.433
+   }
+  },
+  {
+   "scene": "rock_garden1",
+   "frame": "LFT_13_014982",
+   "cost_zero": 24.602,
+   "cost_best": 16.604,
+   "dx": 38,
+   "dy": 48,
+   "mode": "rot180",
+   "improve_pct": 32.51,
+   "cost_random": 23.653,
+   "cost_dy_only": {
+    "-20": 26.356,
+    "-10": 25.181,
+    "0": 24.602,
+    "10": 24.006,
+    "20": 22.896
+   }
+  },
+  {
+   "scene": "rock_garden1",
+   "frame": "LFT_13_015204",
+   "cost_zero": 28.062,
+   "cost_best": 12.131,
+   "dx": -14,
+   "dy": 48,
+   "mode": "flipud",
+   "improve_pct": 56.77,
+   "cost_random": 31.437,
+   "cost_dy_only": {
+    "-20": 31.874,
+    "-10": 29.888,
+    "0": 28.062,
+    "10": 26.088,
+    "20": 24.407
+   }
+  },
+  {
+   "scene": "rock_garden1",
+   "frame": "LFT_13_015432",
+   "cost_zero": 18.549,
+   "cost_best": 12.594,
+   "dx": -44,
+   "dy": 40,
+   "mode": "fliplr",
+   "improve_pct": 32.11,
+   "cost_random": 20.279,
+   "cost_dy_only": {
+    "-20": 21.205,
+    "-10": 20.044,
+    "0": 18.549,
+    "10": 17.147,
+    "20": 16.162
+   }
+  },
+  {
+   "scene": "rock_garden1",
+   "frame": "LFT_13_015660",
+   "cost_zero": 17.985,
+   "cost_best": 11.759,
+   "dx": -46,
+   "dy": 48,
+   "mode": "identity",
+   "improve_pct": 34.62,
+   "cost_random": 21.603,
+   "cost_dy_only": {
+    "-20": 20.438,
+    "-10": 19.324,
+    "0": 17.985,
+    "10": 16.84,
+    "20": 16.21
+   }
+  },
+  {
+   "scene": "rock_garden1",
+   "frame": "LFT_13_015882",
+   "cost_zero": 16.363,
+   "cost_best": 11.676,
+   "dx": -38,
+   "dy": 48,
+   "mode": "rot180",
+   "improve_pct": 28.64,
+   "cost_random": 19.206,
+   "cost_dy_only": {
+    "-20": 18.776,
+    "-10": 17.394,
+    "0": 16.363,
+    "10": 16.055,
+    "20": 16.03
+   }
+  },
+  {
+   "scene": "rock_garden1",
+   "frame": "LFT_13_016110",
+   "cost_zero": 11.803,
+   "cost_best": 8.094,
+   "dx": -38,
+   "dy": 48,
+   "mode": "identity",
+   "improve_pct": 31.42,
+   "cost_random": 12.701,
+   "cost_dy_only": {
+    "-20": 15.238,
+    "-10": 13.462,
+    "0": 11.803,
+    "10": 10.633,
+    "20": 9.52
+   }
+  },
+  {
+   "scene": "rock_garden1",
+   "frame": "LFT_13_016338",
+   "cost_zero": 17.521,
+   "cost_best": 5.96,
+   "dx": 34,
+   "dy": -8,
+   "mode": "rot180",
+   "improve_pct": 65.99,
+   "cost_random": 18.963,
+   "cost_dy_only": {
+    "-20": 20.651,
+    "-10": 19.1,
+    "0": 17.521,
+    "10": 16.132,
+    "20": 15.047
+   }
+  },
+  {
+   "scene": "rock_garden2",
+   "frame": "LFT_16_000006",
+   "cost_zero": 27.532,
+   "cost_best": 12.51,
+   "dx": 28,
+   "dy": -22,
+   "mode": "rot180",
+   "improve_pct": 54.56,
+   "cost_random": 30.794,
+   "cost_dy_only": {
+    "-20": 33.732,
+    "-10": 30.735,
+    "0": 27.532,
+    "10": 25.144,
+    "20": 23.013
+   }
+  },
+  {
+   "scene": "rock_garden2",
+   "frame": "LFT_16_000084",
+   "cost_zero": 25.555,
+   "cost_best": 10.229,
+   "dx": -38,
+   "dy": 0,
+   "mode": "rot180",
+   "improve_pct": 59.97,
+   "cost_random": 30.394,
+   "cost_dy_only": {
+    "-20": 30.891,
+    "-10": 28.063,
+    "0": 25.555,
+    "10": 23.761,
+    "20": 22.217
+   }
+  },
+  {
+   "scene": "rock_garden2",
+   "frame": "LFT_16_000162",
+   "cost_zero": 23.159,
+   "cost_best": 11.338,
+   "dx": 6,
+   "dy": 28,
+   "mode": "rot180",
+   "improve_pct": 51.04,
+   "cost_random": 27.06,
+   "cost_dy_only": {
+    "-20": 28.375,
+    "-10": 25.671,
+    "0": 23.159,
+    "10": 21.223,
+    "20": 19.289
+   }
+  },
+  {
+   "scene": "rock_garden2",
+   "frame": "LFT_16_000240",
+   "cost_zero": 22.833,
+   "cost_best": 11.549,
+   "dx": 34,
+   "dy": -10,
+   "mode": "rot180",
+   "improve_pct": 49.42,
+   "cost_random": 28.624,
+   "cost_dy_only": {
+    "-20": 27.934,
+    "-10": 25.23,
+    "0": 22.833,
+    "10": 21.224,
+    "20": 20.045
+   }
+  },
+  {
+   "scene": "rock_garden2",
+   "frame": "LFT_16_000318",
+   "cost_zero": 25.654,
+   "cost_best": 12.51,
+   "dx": -48,
+   "dy": 20,
+   "mode": "flipud",
+   "improve_pct": 51.23,
+   "cost_random": 31.133,
+   "cost_dy_only": {
+    "-20": 30.6,
+    "-10": 28.089,
+    "0": 25.654,
+    "10": 23.996,
+    "20": 22.634
+   }
+  },
+  {
+   "scene": "rock_garden2",
+   "frame": "LFT_16_000402",
+   "cost_zero": 22.977,
+   "cost_best": 10.499,
+   "dx": -48,
+   "dy": 26,
+   "mode": "rot180",
+   "improve_pct": 54.31,
+   "cost_random": 28.197,
+   "cost_dy_only": {
+    "-20": 27.407,
+    "-10": 25.13,
+    "0": 22.977,
+    "10": 21.435,
+    "20": 20.115
+   }
+  },
+  {
+   "scene": "rock_garden2",
+   "frame": "LFT_16_000480",
+   "cost_zero": 25.372,
+   "cost_best": 8.976,
+   "dx": -48,
+   "dy": -22,
+   "mode": "rot180",
+   "improve_pct": 64.62,
+   "cost_random": 31.141,
+   "cost_dy_only": {
+    "-20": 30.323,
+    "-10": 27.739,
+    "0": 25.372,
+    "10": 23.849,
+    "20": 22.297
+   }
+  },
+  {
+   "scene": "rock_garden2",
+   "frame": "LFT_16_000558",
+   "cost_zero": 24.087,
+   "cost_best": 6.989,
+   "dx": -38,
+   "dy": -48,
+   "mode": "rot180",
+   "improve_pct": 70.98,
+   "cost_random": 30.266,
+   "cost_dy_only": {
+    "-20": 29.57,
+    "-10": 26.367,
+    "0": 24.087,
+    "10": 22.646,
+    "20": 21.422
+   }
+  },
+  {
+   "scene": "rock_garden2",
+   "frame": "LFT_16_000636",
+   "cost_zero": 24.061,
+   "cost_best": 5.942,
+   "dx": -6,
+   "dy": 4,
+   "mode": "rot180",
+   "improve_pct": 75.3,
+   "cost_random": 28.746,
+   "cost_dy_only": {
+    "-20": 28.886,
+    "-10": 26.259,
+    "0": 24.061,
+    "10": 23.048,
+    "20": 22.451
+   }
+  },
+  {
+   "scene": "rock_garden2",
+   "frame": "LFT_16_000714",
+   "cost_zero": 22.59,
+   "cost_best": 7.427,
+   "dx": 48,
+   "dy": 18,
+   "mode": "rot180",
+   "improve_pct": 67.12,
+   "cost_random": 27.205,
+   "cost_dy_only": {
+    "-20": 25.093,
+    "-10": 24.045,
+    "0": 22.59,
+    "10": 21.036,
+    "20": 20.283
+   }
+  },
+  {
+   "scene": "rock_garden2",
+   "frame": "LFT_16_000798",
+   "cost_zero": 15.952,
+   "cost_best": 9.759,
+   "dx": 2,
+   "dy": 32,
+   "mode": "flipud",
+   "improve_pct": 38.82,
+   "cost_random": 21.363,
+   "cost_dy_only": {
+    "-20": 20.261,
+    "-10": 17.859,
+    "0": 15.952,
+    "10": 14.544,
+    "20": 13.699
+   }
+  },
+  {
+   "scene": "rock_garden2",
+   "frame": "LFT_16_000876",
+   "cost_zero": 12.545,
+   "cost_best": 7.827,
+   "dx": 42,
+   "dy": 34,
+   "mode": "fliplr",
+   "improve_pct": 37.61,
+   "cost_random": 16.089,
+   "cost_dy_only": {
+    "-20": 15.613,
+    "-10": 13.973,
+    "0": 12.545,
+    "10": 11.345,
+    "20": 10.471
+   }
+  },
+  {
+   "scene": "rock_garden2",
+   "frame": "LFT_16_000954",
+   "cost_zero": 12.457,
+   "cost_best": 8.252,
+   "dx": 48,
+   "dy": 48,
+   "mode": "identity",
+   "improve_pct": 33.75,
+   "cost_random": 13.855,
+   "cost_dy_only": {
+    "-20": 13.764,
+    "-10": 13.083,
+    "0": 12.457,
+    "10": 11.457,
+    "20": 10.505
+   }
+  },
+  {
+   "scene": "rock_garden2",
+   "frame": "LFT_16_001032",
+   "cost_zero": 14.895,
+   "cost_best": 7.87,
+   "dx": 16,
+   "dy": -48,
+   "mode": "rot180",
+   "improve_pct": 47.16,
+   "cost_random": 17.166,
+   "cost_dy_only": {
+    "-20": 16.827,
+    "-10": 15.68,
+    "0": 14.895,
+    "10": 13.843,
+    "20": 12.928
+   }
+  },
+  {
+   "scene": "rock_garden2",
+   "frame": "LFT_16_001116",
+   "cost_zero": 11.968,
+   "cost_best": 6.286,
+   "dx": 38,
+   "dy": -18,
+   "mode": "rot180",
+   "improve_pct": 47.48,
+   "cost_random": 13.726,
+   "cost_dy_only": {
+    "-20": 13.13,
+    "-10": 12.314,
+    "0": 11.968,
+    "10": 11.374,
+    "20": 11.003
+   }
+  },
+  {
+   "scene": "rock_garden2",
+   "frame": "LFT_16_001194",
+   "cost_zero": 12.798,
+   "cost_best": 4.614,
+   "dx": 42,
+   "dy": 48,
+   "mode": "rot180",
+   "improve_pct": 63.95,
+   "cost_random": 14.973,
+   "cost_dy_only": {
+    "-20": 15.25,
+    "-10": 13.733,
+    "0": 12.798,
+    "10": 11.94,
+    "20": 11.753
+   }
+  },
+  {
+   "scene": "rock_garden2",
+   "frame": "LFT_16_001272",
+   "cost_zero": 9.936,
+   "cost_best": 7.331,
+   "dx": 48,
+   "dy": 48,
+   "mode": "fliplr",
+   "improve_pct": 26.21,
+   "cost_random": 12.159,
+   "cost_dy_only": {
+    "-20": 11.284,
+    "-10": 10.654,
+    "0": 9.936,
+    "10": 10.019,
+    "20": 10.543
+   }
+  },
+  {
+   "scene": "rock_garden2",
+   "frame": "LFT_16_001350",
+   "cost_zero": 9.527,
+   "cost_best": 4.021,
+   "dx": 30,
+   "dy": -4,
+   "mode": "rot180",
+   "improve_pct": 57.79,
+   "cost_random": 13.235,
+   "cost_dy_only": {
+    "-20": 10.953,
+    "-10": 10.314,
+    "0": 9.527,
+    "10": 9.292,
+    "20": 9.134
+   }
+  },
+  {
+   "scene": "rock_garden2",
+   "frame": "LFT_16_001428",
+   "cost_zero": 10.056,
+   "cost_best": 9.961,
+   "dx": -4,
+   "dy": 4,
+   "mode": "identity",
+   "improve_pct": 0.95,
+   "cost_random": 15.48,
+   "cost_dy_only": {
+    "-20": 11.771,
+    "-10": 10.805,
+    "0": 10.056,
+    "10": 10.023,
+    "20": 10.315
+   }
+  },
+  {
+   "scene": "rock_garden2",
+   "frame": "LFT_16_001512",
+   "cost_zero": 10.329,
+   "cost_best": 10.232,
+   "dx": 4,
+   "dy": 12,
+   "mode": "identity",
+   "improve_pct": 0.93,
+   "cost_random": 13.718,
+   "cost_dy_only": {
+    "-20": 11.428,
+    "-10": 10.637,
+    "0": 10.329,
+    "10": 10.295,
+    "20": 10.512
+   }
+  },
+  {
+   "scene": "rock_garden2",
+   "frame": "LFT_16_001590",
+   "cost_zero": 8.924,
+   "cost_best": 6.598,
+   "dx": 8,
+   "dy": 48,
+   "mode": "identity",
+   "improve_pct": 26.07,
+   "cost_random": 9.568,
+   "cost_dy_only": {
+    "-20": 9.519,
+    "-10": 9.144,
+    "0": 8.924,
+    "10": 8.291,
+    "20": 7.656
+   }
+  },
+  {
+   "scene": "rock_garden2",
+   "frame": "LFT_16_001668",
+   "cost_zero": 9.011,
+   "cost_best": 7.272,
+   "dx": -24,
+   "dy": 28,
+   "mode": "identity",
+   "improve_pct": 19.31,
+   "cost_random": 9.766,
+   "cost_dy_only": {
+    "-20": 9.333,
+    "-10": 9.182,
+    "0": 9.011,
+    "10": 8.594,
+    "20": 8.242
+   }
+  },
+  {
+   "scene": "rock_garden2",
+   "frame": "LFT_16_001746",
+   "cost_zero": 9.474,
+   "cost_best": 8.116,
+   "dx": 28,
+   "dy": 48,
+   "mode": "identity",
+   "improve_pct": 14.34,
+   "cost_random": 9.537,
+   "cost_dy_only": {
+    "-20": 9.941,
+    "-10": 9.685,
+    "0": 9.474,
+    "10": 9.397,
+    "20": 9.453
+   }
+  },
+  {
+   "scene": "rock_garden2",
+   "frame": "LFT_16_001830",
+   "cost_zero": 7.789,
+   "cost_best": 5.673,
+   "dx": 48,
+   "dy": -18,
+   "mode": "identity",
+   "improve_pct": 27.16,
+   "cost_random": 6.116,
+   "cost_dy_only": {
+    "-20": 7.701,
+    "-10": 7.658,
+    "0": 7.789,
+    "10": 7.964,
+    "20": 7.684
+   }
+  },
+  {
+   "scene": "canyon1",
+   "frame": "LFT_01_000006",
+   "cost_zero": 98.402,
+   "cost_best": 17.013,
+   "dx": -22,
+   "dy": 30,
+   "mode": "rot180",
+   "improve_pct": 82.71,
+   "cost_random": 112.268,
+   "cost_dy_only": {
+    "-20": 104.208,
+    "-10": 100.943,
+    "0": 98.402,
+    "10": 96.553,
+    "20": 95.097
+   }
+  },
+  {
+   "scene": "canyon1",
+   "frame": "LFT_01_000996",
+   "cost_zero": 53.303,
+   "cost_best": 40.045,
+   "dx": -48,
+   "dy": 48,
+   "mode": "identity",
+   "improve_pct": 24.87,
+   "cost_random": 65.126,
+   "cost_dy_only": {
+    "-20": 60.506,
+    "-10": 56.793,
+    "0": 53.303,
+    "10": 50.828,
+    "20": 48.715
+   }
+  },
+  {
+   "scene": "canyon1",
+   "frame": "LFT_01_001986",
+   "cost_zero": 80.949,
+   "cost_best": 12.196,
+   "dx": -24,
+   "dy": 48,
+   "mode": "fliplr",
+   "improve_pct": 84.93,
+   "cost_random": 71.462,
+   "cost_dy_only": {
+    "-20": 88.557,
+    "-10": 84.852,
+    "0": 80.949,
+    "10": 78.039,
+    "20": 75.741
+   }
+  },
+  {
+   "scene": "canyon1",
+   "frame": "LFT_01_002976",
+   "cost_zero": 27.343,
+   "cost_best": 18.487,
+   "dx": -48,
+   "dy": 48,
+   "mode": "fliplr",
+   "improve_pct": 32.39,
+   "cost_random": 34.804,
+   "cost_dy_only": {
+    "-20": 34.458,
+    "-10": 30.812,
+    "0": 27.343,
+    "10": 25.026,
+    "20": 23.261
+   }
+  },
+  {
+   "scene": "canyon1",
+   "frame": "LFT_01_003972",
+   "cost_zero": 28.265,
+   "cost_best": 15.395,
+   "dx": -22,
+   "dy": 48,
+   "mode": "fliplr",
+   "improve_pct": 45.54,
+   "cost_random": 35.469,
+   "cost_dy_only": {
+    "-20": 35.464,
+    "-10": 31.78,
+    "0": 28.265,
+    "10": 25.521,
+    "20": 23.358
+   }
+  },
+  {
+   "scene": "canyon1",
+   "frame": "LFT_01_004962",
+   "cost_zero": 28.3,
+   "cost_best": 15.523,
+   "dx": -34,
+   "dy": 48,
+   "mode": "fliplr",
+   "improve_pct": 45.15,
+   "cost_random": 37.04,
+   "cost_dy_only": {
+    "-20": 34.596,
+    "-10": 31.267,
+    "0": 28.3,
+    "10": 25.649,
+    "20": 23.414
+   }
+  },
+  {
+   "scene": "canyon1",
+   "frame": "LFT_01_005952",
+   "cost_zero": 29.492,
+   "cost_best": 12.511,
+   "dx": -48,
+   "dy": 48,
+   "mode": "fliplr",
+   "improve_pct": 57.58,
+   "cost_random": 33.401,
+   "cost_dy_only": {
+    "-20": 36.751,
+    "-10": 33.225,
+    "0": 29.492,
+    "10": 26.233,
+    "20": 23.783
+   }
+  },
+  {
+   "scene": "canyon1",
+   "frame": "LFT_01_006948",
+   "cost_zero": 14.815,
+   "cost_best": 9.772,
+   "dx": 48,
+   "dy": 48,
+   "mode": "fliplr",
+   "improve_pct": 34.04,
+   "cost_random": 19.832,
+   "cost_dy_only": {
+    "-20": 18.797,
+    "-10": 16.648,
+    "0": 14.815,
+    "10": 13.608,
+    "20": 13.149
+   }
+  },
+  {
+   "scene": "canyon1",
+   "frame": "LFT_01_007938",
+   "cost_zero": 23.268,
+   "cost_best": 14.489,
+   "dx": -48,
+   "dy": 48,
+   "mode": "fliplr",
+   "improve_pct": 37.73,
+   "cost_random": 30.286,
+   "cost_dy_only": {
+    "-20": 28.892,
+    "-10": 25.74,
+    "0": 23.268,
+    "10": 21.249,
+    "20": 19.145
+   }
+  },
+  {
+   "scene": "canyon1",
+   "frame": "LFT_01_008928",
+   "cost_zero": 29.753,
+   "cost_best": 5.269,
+   "dx": -48,
+   "dy": -26,
+   "mode": "rot180",
+   "improve_pct": 82.29,
+   "cost_random": 29.765,
+   "cost_dy_only": {
+    "-20": 31.414,
+    "-10": 31.324,
+    "0": 29.753,
+    "10": 26.701,
+    "20": 24.205
+   }
+  },
+  {
+   "scene": "canyon1",
+   "frame": "LFT_01_009924",
+   "cost_zero": 20.164,
+   "cost_best": 6.627,
+   "dx": 46,
+   "dy": -26,
+   "mode": "rot180",
+   "improve_pct": 67.13,
+   "cost_random": 31.604,
+   "cost_dy_only": {
+    "-20": 29.826,
+    "-10": 24.564,
+    "0": 20.164,
+    "10": 16.788,
+    "20": 13.97
+   }
+  },
+  {
+   "scene": "canyon1",
+   "frame": "LFT_01_010914",
+   "cost_zero": 7.695,
+   "cost_best": 3.287,
+   "dx": -32,
+   "dy": 48,
+   "mode": "fliplr",
+   "improve_pct": 57.29,
+   "cost_random": 13.79,
+   "cost_dy_only": {
+    "-20": 11.2,
+    "-10": 9.061,
+    "0": 7.695,
+    "10": 6.735,
+    "20": 6.17
+   }
+  },
+  {
+   "scene": "canyon1",
+   "frame": "LFT_01_011904",
+   "cost_zero": 12.956,
+   "cost_best": 4.364,
+   "dx": -48,
+   "dy": 48,
+   "mode": "fliplr",
+   "improve_pct": 66.31,
+   "cost_random": 17.877,
+   "cost_dy_only": {
+    "-20": 18.355,
+    "-10": 15.74,
+    "0": 12.956,
+    "10": 10.882,
+    "20": 8.843
+   }
+  },
+  {
+   "scene": "canyon1",
+   "frame": "LFT_01_012894",
+   "cost_zero": 24.788,
+   "cost_best": 12.068,
+   "dx": 48,
+   "dy": 16,
+   "mode": "fliplr",
+   "improve_pct": 51.32,
+   "cost_random": 24.807,
+   "cost_dy_only": {
+    "-20": 24.464,
+    "-10": 25.217,
+    "0": 24.788,
+    "10": 22.881,
+    "20": 21.327
+   }
+  },
+  {
+   "scene": "canyon1",
+   "frame": "LFT_01_013890",
+   "cost_zero": 48.398,
+   "cost_best": 4.738,
+   "dx": 44,
+   "dy": 12,
+   "mode": "rot180",
+   "improve_pct": 90.21,
+   "cost_random": 61.099,
+   "cost_dy_only": {
+    "-20": 49.827,
+    "-10": 49.018,
+    "0": 48.398,
+    "10": 48.133,
+    "20": 48.281
+   }
+  },
+  {
+   "scene": "canyon1",
+   "frame": "LFT_01_014880",
+   "cost_zero": 29.494,
+   "cost_best": 16.967,
+   "dx": -12,
+   "dy": 48,
+   "mode": "identity",
+   "improve_pct": 42.47,
+   "cost_random": 40.878,
+   "cost_dy_only": {
+    "-20": 38.726,
+    "-10": 34.054,
+    "0": 29.494,
+    "10": 25.533,
+    "20": 22.479
+   }
+  },
+  {
+   "scene": "canyon1",
+   "frame": "LFT_01_015870",
+   "cost_zero": 53.351,
+   "cost_best": 21.854,
+   "dx": 48,
+   "dy": 48,
+   "mode": "flipud",
+   "improve_pct": 59.04,
+   "cost_random": 64.376,
+   "cost_dy_only": {
+    "-20": 60.312,
+    "-10": 57.059,
+    "0": 53.351,
+    "10": 49.907,
+    "20": 46.875
+   }
+  },
+  {
+   "scene": "canyon1",
+   "frame": "LFT_01_016866",
+   "cost_zero": 37.228,
+   "cost_best": 21.081,
+   "dx": -48,
+   "dy": 48,
+   "mode": "identity",
+   "improve_pct": 43.37,
+   "cost_random": 50.65,
+   "cost_dy_only": {
+    "-20": 45.209,
+    "-10": 41.102,
+    "0": 37.228,
+    "10": 33.924,
+    "20": 31.205
+   }
+  },
+  {
+   "scene": "canyon1",
+   "frame": "LFT_01_017856",
+   "cost_zero": 42.051,
+   "cost_best": 15.587,
+   "dx": -48,
+   "dy": 48,
+   "mode": "rot180",
+   "improve_pct": 62.93,
+   "cost_random": 59.976,
+   "cost_dy_only": {
+    "-20": 50.148,
+    "-10": 45.958,
+    "0": 42.051,
+    "10": 38.409,
+    "20": 34.727
+   }
+  },
+  {
+   "scene": "canyon1",
+   "frame": "LFT_01_018846",
+   "cost_zero": 24.46,
+   "cost_best": 7.989,
+   "dx": -48,
+   "dy": -40,
+   "mode": "flipud",
+   "improve_pct": 67.34,
+   "cost_random": 28.43,
+   "cost_dy_only": {
+    "-20": 26.222,
+    "-10": 24.82,
+    "0": 24.46,
+    "10": 22.306,
+    "20": 20.623
+   }
+  },
+  {
+   "scene": "canyon1",
+   "frame": "LFT_01_019842",
+   "cost_zero": 51.535,
+   "cost_best": 9.271,
+   "dx": -48,
+   "dy": 46,
+   "mode": "rot180",
+   "improve_pct": 82.01,
+   "cost_random": 63.33,
+   "cost_dy_only": {
+    "-20": 58.689,
+    "-10": 55.178,
+    "0": 51.535,
+    "10": 48.584,
+    "20": 46.182
+   }
+  },
+  {
+   "scene": "canyon1",
+   "frame": "LFT_01_020832",
+   "cost_zero": 39.558,
+   "cost_best": 23.886,
+   "dx": -18,
+   "dy": 48,
+   "mode": "identity",
+   "improve_pct": 39.62,
+   "cost_random": 59.64,
+   "cost_dy_only": {
+    "-20": 49.329,
+    "-10": 44.293,
+    "0": 39.558,
+    "10": 35.62,
+    "20": 32.1
+   }
+  },
+  {
+   "scene": "canyon1",
+   "frame": "LFT_01_021822",
+   "cost_zero": 22.061,
+   "cost_best": 4.132,
+   "dx": 36,
+   "dy": 48,
+   "mode": "rot180",
+   "improve_pct": 81.27,
+   "cost_random": 28.642,
+   "cost_dy_only": {
+    "-20": 24.651,
+    "-10": 23.312,
+    "0": 22.061,
+    "10": 20.923,
+    "20": 20.24
+   }
+  },
+  {
+   "scene": "canyon1",
+   "frame": "LFT_01_022818",
+   "cost_zero": 8.383,
+   "cost_best": 4.364,
+   "dx": -28,
+   "dy": 42,
+   "mode": "identity",
+   "improve_pct": 47.94,
+   "cost_random": 21.557,
+   "cost_dy_only": {
+    "-20": 15.661,
+    "-10": 11.209,
+    "0": 8.383,
+    "10": 6.697,
+    "20": 5.853
+   }
+  },
+  {
+   "scene": "canyon2",
+   "frame": "LFT_03_000006",
+   "cost_zero": 107.618,
+   "cost_best": 15.706,
+   "dx": -48,
+   "dy": 48,
+   "mode": "fliplr",
+   "improve_pct": 85.41,
+   "cost_random": 115.132,
+   "cost_dy_only": {
+    "-20": 114.131,
+    "-10": 110.766,
+    "0": 107.618,
+    "10": 104.794,
+    "20": 102.33
+   }
+  },
+  {
+   "scene": "canyon2",
+   "frame": "LFT_03_000618",
+   "cost_zero": 100.121,
+   "cost_best": 17.214,
+   "dx": -48,
+   "dy": 48,
+   "mode": "rot180",
+   "improve_pct": 82.81,
+   "cost_random": 111.705,
+   "cost_dy_only": {
+    "-20": 107.12,
+    "-10": 103.663,
+    "0": 100.121,
+    "10": 97.235,
+    "20": 94.587
+   }
+  },
+  {
+   "scene": "canyon2",
+   "frame": "LFT_03_001236",
+   "cost_zero": 79.068,
+   "cost_best": 57.314,
+   "dx": -48,
+   "dy": 48,
+   "mode": "identity",
+   "improve_pct": 27.51,
+   "cost_random": 94.392,
+   "cost_dy_only": {
+    "-20": 87.346,
+    "-10": 83.13,
+    "0": 79.068,
+    "10": 75.245,
+    "20": 71.662
+   }
+  },
+  {
+   "scene": "canyon2",
+   "frame": "LFT_03_001848",
+   "cost_zero": 61.995,
+   "cost_best": 25.909,
+   "dx": -6,
+   "dy": 48,
+   "mode": "flipud",
+   "improve_pct": 58.21,
+   "cost_random": 73.506,
+   "cost_dy_only": {
+    "-20": 70.73,
+    "-10": 66.383,
+    "0": 61.995,
+    "10": 58.223,
+    "20": 54.788
+   }
+  },
+  {
+   "scene": "canyon2",
+   "frame": "LFT_03_002466",
+   "cost_zero": 41.295,
+   "cost_best": 21.454,
+   "dx": -48,
+   "dy": 48,
+   "mode": "rot180",
+   "improve_pct": 48.05,
+   "cost_random": 53.075,
+   "cost_dy_only": {
+    "-20": 48.532,
+    "-10": 44.945,
+    "0": 41.295,
+    "10": 38.327,
+    "20": 35.959
+   }
+  },
+  {
+   "scene": "canyon2",
+   "frame": "LFT_03_003084",
+   "cost_zero": 32.622,
+   "cost_best": 13.119,
+   "dx": -48,
+   "dy": -48,
+   "mode": "rot180",
+   "improve_pct": 59.79,
+   "cost_random": 39.384,
+   "cost_dy_only": {
+    "-20": 35.99,
+    "-10": 34.035,
+    "0": 32.622,
+    "10": 31.793,
+    "20": 31.48
+   }
+  },
+  {
+   "scene": "canyon2",
+   "frame": "LFT_03_003696",
+   "cost_zero": 32.149,
+   "cost_best": 24.458,
+   "dx": -48,
+   "dy": 48,
+   "mode": "fliplr",
+   "improve_pct": 23.93,
+   "cost_random": 37.228,
+   "cost_dy_only": {
+    "-20": 38.097,
+    "-10": 35.012,
+    "0": 32.149,
+    "10": 29.794,
+    "20": 27.734
+   }
+  },
+  {
+   "scene": "canyon2",
+   "frame": "LFT_03_004314",
+   "cost_zero": 27.434,
+   "cost_best": 11.134,
+   "dx": 0,
+   "dy": 48,
+   "mode": "rot180",
+   "improve_pct": 59.42,
+   "cost_random": 36.9,
+   "cost_dy_only": {
+    "-20": 33.5,
+    "-10": 30.57,
+    "0": 27.434,
+    "10": 25.012,
+    "20": 22.917
+   }
+  },
+  {
+   "scene": "canyon2",
+   "frame": "LFT_03_004932",
+   "cost_zero": 29.284,
+   "cost_best": 7.434,
+   "dx": 48,
+   "dy": -48,
+   "mode": "rot180",
+   "improve_pct": 74.62,
+   "cost_random": 39.285,
+   "cost_dy_only": {
+    "-20": 36.743,
+    "-10": 32.998,
+    "0": 29.284,
+    "10": 26.541,
+    "20": 24.268
+   }
+  },
+  {
+   "scene": "canyon2",
+   "frame": "LFT_03_005544",
+   "cost_zero": 33.426,
+   "cost_best": 16.102,
+   "dx": -48,
+   "dy": 48,
+   "mode": "fliplr",
+   "improve_pct": 51.83,
+   "cost_random": 45.731,
+   "cost_dy_only": {
+    "-20": 40.369,
+    "-10": 37.026,
+    "0": 33.426,
+    "10": 30.718,
+    "20": 28.727
+   }
+  },
+  {
+   "scene": "canyon2",
+   "frame": "LFT_03_006162",
+   "cost_zero": 34.418,
+   "cost_best": 13.138,
+   "dx": -48,
+   "dy": 48,
+   "mode": "rot180",
+   "improve_pct": 61.83,
+   "cost_random": 46.405,
+   "cost_dy_only": {
+    "-20": 42.347,
+    "-10": 38.495,
+    "0": 34.418,
+    "10": 32.173,
+    "20": 30.715
+   }
+  },
+  {
+   "scene": "canyon2",
+   "frame": "LFT_03_006780",
+   "cost_zero": 21.789,
+   "cost_best": 14.244,
+   "dx": -4,
+   "dy": 48,
+   "mode": "identity",
+   "improve_pct": 34.63,
+   "cost_random": 27.727,
+   "cost_dy_only": {
+    "-20": 28.353,
+    "-10": 25.158,
+    "0": 21.789,
+    "10": 20.042,
+    "20": 18.637
+   }
+  },
+  {
+   "scene": "canyon2",
+   "frame": "LFT_03_007392",
+   "cost_zero": 28.607,
+   "cost_best": 11.096,
+   "dx": -24,
+   "dy": 48,
+   "mode": "fliplr",
+   "improve_pct": 61.21,
+   "cost_random": 35.306,
+   "cost_dy_only": {
+    "-20": 37.118,
+    "-10": 32.674,
+    "0": 28.607,
+    "10": 25.544,
+    "20": 22.648
+   }
+  },
+  {
+   "scene": "canyon2",
+   "frame": "LFT_03_008010",
+   "cost_zero": 39.729,
+   "cost_best": 17.146,
+   "dx": -48,
+   "dy": 48,
+   "mode": "rot180",
+   "improve_pct": 56.84,
+   "cost_random": 40.951,
+   "cost_dy_only": {
+    "-20": 45.142,
+    "-10": 42.481,
+    "0": 39.729,
+    "10": 37.474,
+    "20": 35.788
+   }
+  },
+  {
+   "scene": "canyon2",
+   "frame": "LFT_03_008628",
+   "cost_zero": 17.801,
+   "cost_best": 5.594,
+   "dx": 48,
+   "dy": 22,
+   "mode": "fliplr",
+   "improve_pct": 68.57,
+   "cost_random": 20.453,
+   "cost_dy_only": {
+    "-20": 20.606,
+    "-10": 19.298,
+    "0": 17.801,
+    "10": 16.98,
+    "20": 16.157
+   }
+  },
+  {
+   "scene": "canyon2",
+   "frame": "LFT_03_009240",
+   "cost_zero": 31.345,
+   "cost_best": 6.22,
+   "dx": -48,
+   "dy": 48,
+   "mode": "rot180",
+   "improve_pct": 80.16,
+   "cost_random": 35.298,
+   "cost_dy_only": {
+    "-20": 34.562,
+    "-10": 33.08,
+    "0": 31.345,
+    "10": 30.209,
+    "20": 29.442
+   }
+  },
+  {
+   "scene": "canyon2",
+   "frame": "LFT_03_009858",
+   "cost_zero": 15.389,
+   "cost_best": 6.127,
+   "dx": -48,
+   "dy": 48,
+   "mode": "fliplr",
+   "improve_pct": 60.19,
+   "cost_random": 20.143,
+   "cost_dy_only": {
+    "-20": 18.389,
+    "-10": 17.09,
+    "0": 15.389,
+    "10": 14.359,
+    "20": 14.107
+   }
+  },
+  {
+   "scene": "canyon2",
+   "frame": "LFT_03_010476",
+   "cost_zero": 20.593,
+   "cost_best": 14.401,
+   "dx": -20,
+   "dy": -48,
+   "mode": "flipud",
+   "improve_pct": 30.07,
+   "cost_random": 20.466,
+   "cost_dy_only": {
+    "-20": 22.461,
+    "-10": 21.343,
+    "0": 20.593,
+    "10": 19.512,
+    "20": 18.366
+   }
+  },
+  {
+   "scene": "canyon2",
+   "frame": "LFT_03_011088",
+   "cost_zero": 11.223,
+   "cost_best": 6.652,
+   "dx": 40,
+   "dy": 46,
+   "mode": "flipud",
+   "improve_pct": 40.73,
+   "cost_random": 13.416,
+   "cost_dy_only": {
+    "-20": 13.112,
+    "-10": 12.023,
+    "0": 11.223,
+    "10": 10.125,
+    "20": 9.309
+   }
+  },
+  {
+   "scene": "canyon2",
+   "frame": "LFT_03_011706",
+   "cost_zero": 8.344,
+   "cost_best": 7.703,
+   "dx": 12,
+   "dy": -4,
+   "mode": "identity",
+   "improve_pct": 7.68,
+   "cost_random": 9.331,
+   "cost_dy_only": {
+    "-20": 9.154,
+    "-10": 8.347,
+    "0": 8.344,
+    "10": 9.201,
+    "20": 9.813
+   }
+  },
+  {
+   "scene": "canyon2",
+   "frame": "LFT_03_012324",
+   "cost_zero": 10.075,
+   "cost_best": 9.081,
+   "dx": -38,
+   "dy": 48,
+   "mode": "flipud",
+   "improve_pct": 9.87,
+   "cost_random": 10.697,
+   "cost_dy_only": {
+    "-20": 11.018,
+    "-10": 10.387,
+    "0": 10.075,
+    "10": 10.704,
+    "20": 10.861
+   }
+  },
+  {
+   "scene": "canyon2",
+   "frame": "LFT_03_012936",
+   "cost_zero": 7.641,
+   "cost_best": 4.044,
+   "dx": 42,
+   "dy": 22,
+   "mode": "rot180",
+   "improve_pct": 47.08,
+   "cost_random": 11.598,
+   "cost_dy_only": {
+    "-20": 11.12,
+    "-10": 9.152,
+    "0": 7.641,
+    "10": 6.538,
+    "20": 5.898
+   }
+  },
+  {
+   "scene": "canyon2",
+   "frame": "LFT_03_013554",
+   "cost_zero": 3.053,
+   "cost_best": 1.622,
+   "dx": 40,
+   "dy": 42,
+   "mode": "identity",
+   "improve_pct": 46.86,
+   "cost_random": 3.828,
+   "cost_dy_only": {
+    "-20": 4.024,
+    "-10": 3.647,
+    "0": 3.053,
+    "10": 2.07,
+    "20": 1.9
+   }
+  },
+  {
+   "scene": "canyon2",
+   "frame": "LFT_03_014172",
+   "cost_zero": 37.052,
+   "cost_best": 0.715,
+   "dx": -44,
+   "dy": -18,
+   "mode": "fliplr",
+   "improve_pct": 98.07,
+   "cost_random": 26.033,
+   "cost_dy_only": {
+    "-20": 40.867,
+    "-10": 39.057,
+    "0": 37.052,
+    "10": 36.834,
+    "20": 39.301
+   }
+  }
+ ]
+}

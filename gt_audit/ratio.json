@@ -1,0 +1,481 @@
+{
+ "fx_rect_half": 921.114884047104,
+ "fxbh": 307.89055997183874,
+ "frames": [
+  {
+   "scene": "rock_garden1",
+   "frame": "LFT_13_011142",
+   "n": 59765,
+   "ratio_median": 0.543,
+   "ratio_p25": 0.537,
+   "ratio_p75": 0.574,
+   "gt_disp_med": 215.9,
+   "sgbm_disp_med": 118.0
+  },
+  {
+   "scene": "rock_garden1",
+   "frame": "LFT_13_011610",
+   "n": 43783,
+   "ratio_median": 0.532,
+   "ratio_p25": 0.522,
+   "ratio_p75": 0.558,
+   "gt_disp_med": 285.7,
+   "sgbm_disp_med": 152.0
+  },
+  {
+   "scene": "rock_garden1",
+   "frame": "LFT_13_012084",
+   "n": 52105,
+   "ratio_median": 0.575,
+   "ratio_p25": 0.564,
+   "ratio_p75": 0.596,
+   "gt_disp_med": 225.3,
+   "sgbm_disp_med": 130.1
+  },
+  {
+   "scene": "rock_garden1",
+   "frame": "LFT_13_012558",
+   "n": 28476,
+   "ratio_median": 0.59,
+   "ratio_p25": 0.552,
+   "ratio_p75": 1.169,
+   "gt_disp_med": 182.8,
+   "sgbm_disp_med": 126.9
+  },
+  {
+   "scene": "rock_garden1",
+   "frame": "LFT_13_013026",
+   "n": 49347,
+   "ratio_median": 0.562,
+   "ratio_p25": 0.531,
+   "ratio_p75": 0.579,
+   "gt_disp_med": 169.1,
+   "sgbm_disp_med": 106.0
+  },
+  {
+   "scene": "rock_garden1",
+   "frame": "LFT_13_013500",
+   "n": 31758,
+   "ratio_median": 0.49,
+   "ratio_p25": 0.086,
+   "ratio_p75": 0.728,
+   "gt_disp_med": 111.9,
+   "sgbm_disp_med": 50.8
+  },
+  {
+   "scene": "rock_garden1",
+   "frame": "LFT_13_013974",
+   "n": 59371,
+   "ratio_median": 0.512,
+   "ratio_p25": 0.507,
+   "ratio_p75": 0.516,
+   "gt_disp_med": 154.4,
+   "sgbm_disp_med": 81.1
+  },
+  {
+   "scene": "rock_garden1",
+   "frame": "LFT_13_014448",
+   "n": 24016,
+   "ratio_median": 0.507,
+   "ratio_p25": 0.409,
+   "ratio_p75": 0.616,
+   "gt_disp_med": 177.9,
+   "sgbm_disp_med": 93.8
+  },
+  {
+   "scene": "rock_garden1",
+   "frame": "LFT_13_014916",
+   "n": 29500,
+   "ratio_median": 0.444,
+   "ratio_p25": 0.341,
+   "ratio_p75": 0.466,
+   "gt_disp_med": 181.7,
+   "sgbm_disp_med": 81.1
+  },
+  {
+   "scene": "rock_garden1",
+   "frame": "LFT_13_015390",
+   "n": 24423,
+   "ratio_median": 0.399,
+   "ratio_p25": 0.315,
+   "ratio_p75": 0.419,
+   "gt_disp_med": 168.8,
+   "sgbm_disp_med": 67.2
+  },
+  {
+   "scene": "rock_garden1",
+   "frame": "LFT_13_015864",
+   "n": 50213,
+   "ratio_median": 0.37,
+   "ratio_p25": 0.362,
+   "ratio_p75": 0.374,
+   "gt_disp_med": 255.1,
+   "sgbm_disp_med": 96.0
+  },
+  {
+   "scene": "rock_garden1",
+   "frame": "LFT_13_016338",
+   "n": 57877,
+   "ratio_median": 0.267,
+   "ratio_p25": 0.256,
+   "ratio_p75": 0.282,
+   "gt_disp_med": 258.2,
+   "sgbm_disp_med": 71.1
+  },
+  {
+   "scene": "rock_garden2",
+   "frame": "LFT_16_000006",
+   "n": 62555,
+   "ratio_median": 0.911,
+   "ratio_p25": 0.896,
+   "ratio_p75": 0.921,
+   "gt_disp_med": 116.5,
+   "sgbm_disp_med": 106.6
+  },
+  {
+   "scene": "rock_garden2",
+   "frame": "LFT_16_000168",
+   "n": 62062,
+   "ratio_median": 0.907,
+   "ratio_p25": 0.893,
+   "ratio_p75": 0.916,
+   "gt_disp_med": 122.9,
+   "sgbm_disp_med": 111.6
+  },
+  {
+   "scene": "rock_garden2",
+   "frame": "LFT_16_000336",
+   "n": 65845,
+   "ratio_median": 0.899,
+   "ratio_p25": 0.886,
+   "ratio_p75": 0.907,
+   "gt_disp_med": 145.9,
+   "sgbm_disp_med": 132.1
+  },
+  {
+   "scene": "rock_garden2",
+   "frame": "LFT_16_000498",
+   "n": 44709,
+   "ratio_median": 0.867,
+   "ratio_p25": 0.846,
+   "ratio_p75": 0.885,
+   "gt_disp_med": 160.8,
+   "sgbm_disp_med": 137.1
+  },
+  {
+   "scene": "rock_garden2",
+   "frame": "LFT_16_000666",
+   "n": 37209,
+   "ratio_median": 0.835,
+   "ratio_p25": 0.799,
+   "ratio_p75": 0.854,
+   "gt_disp_med": 185.1,
+   "sgbm_disp_med": 151.9
+  },
+  {
+   "scene": "rock_garden2",
+   "frame": "LFT_16_000834",
+   "n": 67994,
+   "ratio_median": 0.823,
+   "ratio_p25": 0.817,
+   "ratio_p75": 0.83,
+   "gt_disp_med": 135.1,
+   "sgbm_disp_med": 111.2
+  },
+  {
+   "scene": "rock_garden2",
+   "frame": "LFT_16_000996",
+   "n": 53483,
+   "ratio_median": 0.831,
+   "ratio_p25": 0.817,
+   "ratio_p75": 0.846,
+   "gt_disp_med": 128.0,
+   "sgbm_disp_med": 104.2
+  },
+  {
+   "scene": "rock_garden2",
+   "frame": "LFT_16_001164",
+   "n": 27455,
+   "ratio_median": 0.855,
+   "ratio_p25": 0.777,
+   "ratio_p75": 0.922,
+   "gt_disp_med": 138.0,
+   "sgbm_disp_med": 97.6
+  },
+  {
+   "scene": "rock_garden2",
+   "frame": "LFT_16_001332",
+   "n": 47651,
+   "ratio_median": 0.909,
+   "ratio_p25": 0.886,
+   "ratio_p75": 0.933,
+   "gt_disp_med": 208.0,
+   "sgbm_disp_med": 190.9
+  },
+  {
+   "scene": "rock_garden2",
+   "frame": "LFT_16_001494",
+   "n": 61957,
+   "ratio_median": 1.055,
+   "ratio_p25": 0.881,
+   "ratio_p75": 1.084,
+   "gt_disp_med": 131.6,
+   "sgbm_disp_med": 136.8
+  },
+  {
+   "scene": "rock_garden2",
+   "frame": "LFT_16_001662",
+   "n": 32264,
+   "ratio_median": 1.034,
+   "ratio_p25": 0.903,
+   "ratio_p75": 1.095,
+   "gt_disp_med": 108.0,
+   "sgbm_disp_med": 105.0
+  },
+  {
+   "scene": "rock_garden2",
+   "frame": "LFT_16_001830",
+   "n": 31355,
+   "ratio_median": 1.031,
+   "ratio_p25": 0.779,
+   "ratio_p75": 1.052,
+   "gt_disp_med": 167.8,
+   "sgbm_disp_med": 166.8
+  },
+  {
+   "scene": "canyon1",
+   "frame": "LFT_01_000006",
+   "n": 32959,
+   "ratio_median": 1.334,
+   "ratio_p25": 1.257,
+   "ratio_p75": 1.93,
+   "gt_disp_med": 50.1,
+   "sgbm_disp_med": 68.8
+  },
+  {
+   "scene": "canyon1",
+   "frame": "LFT_01_002076",
+   "n": 85157,
+   "ratio_median": 1.125,
+   "ratio_p25": 1.114,
+   "ratio_p75": 1.148,
+   "gt_disp_med": 105.9,
+   "sgbm_disp_med": 119.0
+  },
+  {
+   "scene": "canyon1",
+   "frame": "LFT_01_004152",
+   "n": 21119,
+   "ratio_median": 1.476,
+   "ratio_p25": 1.083,
+   "ratio_p75": 1.858,
+   "gt_disp_med": 47.3,
+   "sgbm_disp_med": 65.9
+  },
+  {
+   "scene": "canyon1",
+   "frame": "LFT_01_006222",
+   "n": 46272,
+   "ratio_median": 1.102,
+   "ratio_p25": 1.079,
+   "ratio_p75": 1.202,
+   "gt_disp_med": 94.4,
+   "sgbm_disp_med": 100.8
+  },
+  {
+   "scene": "canyon1",
+   "frame": "LFT_01_008298",
+   "n": 15183,
+   "ratio_median": 1.193,
+   "ratio_p25": 0.806,
+   "ratio_p75": 1.746,
+   "gt_disp_med": 57.8,
+   "sgbm_disp_med": 69.2
+  },
+  {
+   "scene": "canyon1",
+   "frame": "LFT_01_010374",
+   "n": 46942,
+   "ratio_median": 1.338,
+   "ratio_p25": 1.239,
+   "ratio_p75": 1.41,
+   "gt_disp_med": 63.7,
+   "sgbm_disp_med": 84.8
+  },
+  {
+   "scene": "canyon1",
+   "frame": "LFT_01_012444",
+   "n": 27196,
+   "ratio_median": 1.135,
+   "ratio_p25": 1.076,
+   "ratio_p75": 1.319,
+   "gt_disp_med": 64.6,
+   "sgbm_disp_med": 73.9
+  },
+  {
+   "scene": "canyon1",
+   "frame": "LFT_01_014520",
+   "n": 25343,
+   "ratio_median": 1.071,
+   "ratio_p25": 1.022,
+   "ratio_p75": 1.31,
+   "gt_disp_med": 62.5,
+   "sgbm_disp_med": 66.9
+  },
+  {
+   "scene": "canyon1",
+   "frame": "LFT_01_016596",
+   "n": 35522,
+   "ratio_median": 1.029,
+   "ratio_p25": 1.002,
+   "ratio_p75": 1.135,
+   "gt_disp_med": 78.7,
+   "sgbm_disp_med": 81.0
+  },
+  {
+   "scene": "canyon1",
+   "frame": "LFT_01_018666",
+   "n": 25483,
+   "ratio_median": 1.068,
+   "ratio_p25": 0.799,
+   "ratio_p75": 1.414,
+   "gt_disp_med": 106.1,
+   "sgbm_disp_med": 96.0
+  },
+  {
+   "scene": "canyon1",
+   "frame": "LFT_01_020742",
+   "n": 55349,
+   "ratio_median": 0.959,
+   "ratio_p25": 0.939,
+   "ratio_p75": 0.98,
+   "gt_disp_med": 93.6,
+   "sgbm_disp_med": 89.2
+  },
+  {
+   "scene": "canyon1",
+   "frame": "LFT_01_022818",
+   "n": 15632,
+   "ratio_median": 1.069,
+   "ratio_p25": 0.95,
+   "ratio_p75": 1.134,
+   "gt_disp_med": 127.0,
+   "sgbm_disp_med": 128.0
+  },
+  {
+   "scene": "canyon2",
+   "frame": "LFT_03_000006",
+   "n": 19598,
+   "ratio_median": 1.323,
+   "ratio_p25": 0.984,
+   "ratio_p75": 2.203,
+   "gt_disp_med": 47.7,
+   "sgbm_disp_med": 71.6
+  },
+  {
+   "scene": "canyon2",
+   "frame": "LFT_03_001290",
+   "n": 41872,
+   "ratio_median": 0.982,
+   "ratio_p25": 0.958,
+   "ratio_p75": 1.017,
+   "gt_disp_med": 87.6,
+   "sgbm_disp_med": 91.1
+  },
+  {
+   "scene": "canyon2",
+   "frame": "LFT_03_002580",
+   "n": 36915,
+   "ratio_median": 0.961,
+   "ratio_p25": 0.942,
+   "ratio_p75": 1.1,
+   "gt_disp_med": 121.8,
+   "sgbm_disp_med": 118.1
+  },
+  {
+   "scene": "canyon2",
+   "frame": "LFT_03_003864",
+   "n": 28934,
+   "ratio_median": 0.972,
+   "ratio_p25": 0.942,
+   "ratio_p75": 1.182,
+   "gt_disp_med": 110.3,
+   "sgbm_disp_med": 110.9
+  },
+  {
+   "scene": "canyon2",
+   "frame": "LFT_03_005154",
+   "n": 35600,
+   "ratio_median": 1.052,
+   "ratio_p25": 0.985,
+   "ratio_p75": 1.131,
+   "gt_disp_med": 76.5,
+   "sgbm_disp_med": 83.9
+  },
+  {
+   "scene": "canyon2",
+   "frame": "LFT_03_006444",
+   "n": 33864,
+   "ratio_median": 1.045,
+   "ratio_p25": 1.005,
+   "ratio_p75": 1.254,
+   "gt_disp_med": 62.4,
+   "sgbm_disp_med": 78.9
+  },
+  {
+   "scene": "canyon2",
+   "frame": "LFT_03_007728",
+   "n": 28892,
+   "ratio_median": 1.033,
+   "ratio_p25": 1.011,
+   "ratio_p75": 1.178,
+   "gt_disp_med": 98.0,
+   "sgbm_disp_med": 101.2
+  },
+  {
+   "scene": "canyon2",
+   "frame": "LFT_03_009018",
+   "n": 55772,
+   "ratio_median": 0.983,
+   "ratio_p25": 0.953,
+   "ratio_p75": 1.032,
+   "gt_disp_med": 105.3,
+   "sgbm_disp_med": 105.2
+  },
+  {
+   "scene": "canyon2",
+   "frame": "LFT_03_010308",
+   "n": 35383,
+   "ratio_median": 0.996,
+   "ratio_p25": 0.92,
+   "ratio_p75": 1.154,
+   "gt_disp_med": 115.6,
+   "sgbm_disp_med": 117.8
+  },
+  {
+   "scene": "canyon2",
+   "frame": "LFT_03_011592",
+   "n": 61920,
+   "ratio_median": 0.904,
+   "ratio_p25": 0.895,
+   "ratio_p75": 0.915,
+   "gt_disp_med": 144.9,
+   "sgbm_disp_med": 129.3
+  },
+  {
+   "scene": "canyon2",
+   "frame": "LFT_03_012882",
+   "n": 23089,
+   "ratio_median": 1.016,
+   "ratio_p25": 0.956,
+   "ratio_p75": 1.064,
+   "gt_disp_med": 92.6,
+   "sgbm_disp_med": 89.2
+  },
+  {
+   "scene": "canyon2",
+   "frame": "LFT_03_014172",
+   "n": 630
+  }
+ ]
+}

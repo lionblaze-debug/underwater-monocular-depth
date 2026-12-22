@@ -1,0 +1,111 @@
+{
+ "fx_rect": 1913.104988365784,
+ "fxb": 639.4717709530981,
+ "frames": [
+  {
+   "scene": "rock_garden1",
+   "frame": "LFT_13_011142",
+   "n_sift": 556,
+   "n_epipolar_ok": 1,
+   "dy_abs_median": 24.88,
+   "control_n": 0
+  },
+  {
+   "scene": "rock_garden1",
+   "frame": "LFT_13_013218",
+   "n_sift": 621,
+   "n_epipolar_ok": 0,
+   "dy_abs_median": 22.7,
+   "control_n": 0
+  },
+  {
+   "scene": "rock_garden1",
+   "frame": "LFT_13_016338",
+   "n_sift": 896,
+   "n_epipolar_ok": 0,
+   "dy_abs_median": 22.39
+  },
+  {
+   "scene": "rock_garden1",
+   "frame": "LFT_13_014256",
+   "n_sift": 266,
+   "n_epipolar_ok": 0,
+   "dy_abs_median": 24.95,
+   "control_n": 0
+  },
+  {
+   "scene": "rock_garden2",
+   "frame": "LFT_16_000006",
+   "n_sift": 472,
+   "n_epipolar_ok": 0,
+   "dy_abs_median": 21.59,
+   "control_n": 0
+  },
+  {
+   "scene": "rock_garden2",
+   "frame": "LFT_16_001098",
+   "n_sift": 490,
+   "n_epipolar_ok": 0,
+   "dy_abs_median": 19.33,
+   "control_n": 0
+  },
+  {
+   "scene": "rock_garden2",
+   "frame": "LFT_16_001830",
+   "n_sift": 333,
+   "n_epipolar_ok": 0,
+   "dy_abs_median": 28.17
+  },
+  {
+   "scene": "canyon1",
+   "frame": "LFT_01_000006",
+   "n_sift": 48,
+   "n_epipolar_ok": 0,
+   "dy_abs_median": 16.73,
+   "control_n": 20
+  },
+  {
+   "scene": "canyon1",
+   "frame": "LFT_01_013692",
+   "n_sift": 471,
+   "n_epipolar_ok": 0,
+   "dy_abs_median": 28.16,
+   "control_n": 56,
+   "control_ratio_median": 0.731,
+   "control_disp_median": 263.7
+  },
+  {
+   "scene": "canyon1",
+   "frame": "LFT_01_022818",
+   "n_sift": 327,
+   "n_epipolar_ok": 7,
+   "dy_abs_median": 14.66
+  },
+  {
+   "scene": "canyon2",
+   "frame": "LFT_03_005670",
+   "n_sift": 696,
+   "n_epipolar_ok": 0,
+   "dy_abs_median": 20.98,
+   "control_n": 0
+  },
+  {
+   "scene": "canyon2",
+   "frame": "LFT_03_000006",
+   "n_sift": 253,
+   "n_epipolar_ok": 0,
+   "dy_abs_median": 25.24,
+   "control_n": 16,
+   "control_ratio_median": 0.568,
+   "control_disp_median": 64.4
+  },
+  {
+   "scene": "canyon2",
+   "frame": "LFT_03_008502",
+   "n_sift": 594,
+   "n_epipolar_ok": 1,
+   "dy_abs_median": 23.01,
+   "control_n": 0
+  }
+ ]
+}

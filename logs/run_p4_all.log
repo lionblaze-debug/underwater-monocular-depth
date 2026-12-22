@@ -1,0 +1,27 @@
+nohup: ignoring input
+
+============================================================
+Running: ckpt_P4_1_fixsplit  start=Tue Nov 10 12:18:43 CST 2026
+============================================================
+[ckpt_P4_1_fixsplit] done at: Tue Nov 10 12:24:23 CST 2026
+Best AbsRel: 0.3068 (from model)
+
+============================================================
+Running: ckpt_P4_2_segfreeze  start=Tue Nov 10 12:24:23 CST 2026
+============================================================
+[ckpt_P4_2_segfreeze] done at: Tue Nov 10 12:30:01 CST 2026
+Best AbsRel: 0.2206 (from model)
+
+============================================================
+Running: ckpt_P4_3_swa  start=Tue Nov 10 12:30:01 CST 2026
+============================================================
+[ckpt_P4_3_swa] done at: Tue Nov 10 12:35:47 CST 2026
+Best AbsRel: 0.0954 (from swa)
+
+============================================================
+Running: ckpt_P4_4_ms  start=Tue Nov 10 12:35:47 CST 2026
+============================================================
+[ckpt_P4_4_ms] done at: Tue Nov 10 12:43:06 CST 2026
+Best AbsRel: 0.1657 (from model)
+
+All P4 done at: Tue Nov 10 12:43:06 CST 2026

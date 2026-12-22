@@ -1,0 +1,20 @@
+[ResNetDepth] timm default
+[ResNetDepth] chs=[64, 128, 256, 512], d=[0.3,9.5], norm=gn
+ckpt: /root/autodl-tmp/ckpt_P7_1_ms_colornorm/best.pt
+use : swa, scene=rock_garden2, d=[0.3,9.5], norm=gn
+[rock_garden2/val] pairs: 61 (total 305, mode=uniform)
+[combined/val] total: 61, d=[0.3,9.5], scenes=['rock_garden2'], balance=False, color_norm=False
+saved /root/autodl-tmp/viz_P7_1_g2/00_LFT_16_000006.png
+saved /root/autodl-tmp/viz_P7_1_g2/01_LFT_16_000036.png
+saved /root/autodl-tmp/viz_P7_1_g2/02_LFT_16_000066.png
+
+=== 按 GT 深度分桶的 AbsRel ===
+  [0.5, 1.0) m : AbsRel=0.2733  pixels=37373
+  [1.0, 1.5) m : AbsRel=0.3545  pixels=789214
+  [1.5, 2.0) m : AbsRel=0.4682  pixels=2372870
+  [2.0, 3.0) m : AbsRel=0.5690  pixels=6079466
+  [3.0, 4.0) m : AbsRel=0.6197  pixels=1898977
+  [4.0, 5.0) m : AbsRel=0.6869  pixels=620506
+  [5.0, 6.0) m : AbsRel=0.7307  pixels=181919
+  [6.0, 8.0) m : AbsRel=0.7955  pixels=160805
+  [8.0, 9.5) m : AbsRel=0.8493  pixels=21966

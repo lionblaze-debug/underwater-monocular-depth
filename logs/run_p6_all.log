@@ -1,0 +1,27 @@
+nohup: ignoring input
+
+============================================================
+Running: ckpt_P6_1_long120  start=Tue Nov 10 17:54:11 CST 2026
+============================================================
+[ckpt_P6_1_long120] done at: Tue Nov 10 18:07:33 CST 2026
+Best AbsRel: 0.0774 (from swa)
+
+============================================================
+Running: ckpt_P6_2_near2  start=Tue Nov 10 18:07:33 CST 2026
+============================================================
+[ckpt_P6_2_near2] done at: Tue Nov 10 18:21:33 CST 2026
+Best AbsRel: 0.0748 (from swa)
+
+============================================================
+Running: ckpt_P6_3_convnext  start=Tue Nov 10 18:21:33 CST 2026
+============================================================
+[ckpt_P6_3_convnext] done at: Tue Nov 10 18:35:51 CST 2026
+Best AbsRel: 0.0914 (from swa)
+
+============================================================
+Running: ckpt_P6_4_convnext_ms  start=Tue Nov 10 18:35:51 CST 2026
+============================================================
+[ckpt_P6_4_convnext_ms] done at: Tue Nov 10 19:00:43 CST 2026
+Best AbsRel: 0.0914 (from ema)
+
+All P6 done at: Tue Nov 10 19:00:43 CST 2026

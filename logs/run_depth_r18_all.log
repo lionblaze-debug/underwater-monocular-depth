@@ -1,0 +1,26 @@
+nohup: ignoring input
+
+============================================================
+Running: ckpt_depth_R18_A_freeze
+Started at: Tue Nov 10 00:45:24 CST 2026
+============================================================
+[ckpt_depth_R18_A_freeze] done at: Tue Nov 10 00:48:45 CST 2026
+Best AbsRel: 0.4130
+
+============================================================
+Running: ckpt_depth_R18_B_reliability
+Started at: Tue Nov 10 00:48:45 CST 2026
+============================================================
+[ckpt_depth_R18_B_reliability] done at: Tue Nov 10 00:52:05 CST 2026
+Best AbsRel: 0.3504
+
+============================================================
+Running: ckpt_depth_R18_C_full
+Started at: Tue Nov 10 00:52:05 CST 2026
+============================================================
+[ckpt_depth_R18_C_full] done at: Tue Nov 10 00:55:26 CST 2026
+Best AbsRel: 0.4221
+
+============================================================
+All ResNet18 experiments done at: Tue Nov 10 00:55:26 CST 2026
+============================================================

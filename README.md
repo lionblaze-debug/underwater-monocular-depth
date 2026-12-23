@@ -225,6 +225,7 @@ python export/export_onnx.py --height 736 --width 1280   # 输出 export/onnx/de
 | P6_2_near2（历史，权重未收录） | rg1 / 9.5 | SWA | 0.0748 | 0.2493 | 0.9551 |
 
 - 前两行可用 `weights/` + `eval_ckpt.py --use ema` 复跑，差值 ≤0.0002（本地 canyon1 3803 对 vs 训练机日志 3802 对，导致 uniform 抽帧错位 1 帧）。
+- 另一组留出权重（`rock_garden1` 未参与训练）在三个训练场景上的同口径结果见「留出场景验证」，center320 三场景混池 AbsRel **0.0336**；其场景集与权重均与本表 P10_2 不同，两组数字不可混用或互相比较。
 - 其余行与当前网络结构不兼容、无法独立复跑，只与 checkpoint 内 `val_metrics` 对齐；**场景集、深度上限都不同，不能与 P10 行横向比较或排序**。P7_1 的 RMSE 0.2199 低于 P10_2，是因为它没跑 canyon 且 `d_max=9.5` 裁掉了远点。
 - 每条实验只跑一次、没有重复种子：P10_1→P10_2 的 −0.0089（15%）相对可信，P8_1→P10_1 的 −0.0012（2%）不足以支撑"多尺度监督有效"。
 - SWA 数字只有日志里的一行：两个收录权重都没有 `swa_model`，`eval_ckpt.py --use swa` 会**静默回退到 `model` 权重却仍打印 `use : swa`**，不能用它验证 SWA。
@@ -312,7 +313,7 @@ python eval_ckpt.py --ckpt weights/ckpt_P10_2_ms_unfreeze_best.pt \
 
 - `scripts/` 与 `logs/` 中保留的是训练机上的绝对路径（`/root/autodl-tmp/...`），迁移后需按本机路径修改。
 - `eval_depth.py` / `eval_depth_quality.py` 为历史自监督代码，留在仓库仅供追溯，不要用于本仓库指标。
-- `gt_audit/rock_garden1_gt_audit.md` 正文有一句写成"GT 深度偏大 2 倍"，方向与该报告自身的视差比数值（≈0.51 ≈ 1/1.96）及本仓库实测相反，**以数值与实测为准（GT 偏小约 2 倍）**。
+- `gt_audit/rock_garden1_gt_audit.md` 的尺度方向已按视差比实测（≈0.51 ≈ 1/1.96）校正为：rock_garden1 的 GT 深度系统性偏小约 2 倍。
 
 ## 致谢
 
